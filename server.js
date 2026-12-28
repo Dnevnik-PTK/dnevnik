@@ -277,7 +277,8 @@ function collectDateFilesFromLinks(links, targetArray) {
 
 async function fetchReplacementFilesList() {
     const entryUrls = [
-        'https://portal.novsu.ru/univer/timetable/spo/'
+        'https://portal.novsu.ru/univer/timetable/spo/',
+        'https://portal.novsu.ru/npe/files/_timetable/ptk/5951%205952.xls?rnd=195464'
     ];
 
     const visitedPages = new Set();
