@@ -616,6 +616,43 @@ async function syncAllDataFromNovsu() {
 
 setInterval(syncAllDataFromNovsu, 30 * 60 * 1000);
 
+app.get('/api/debug-novsu', async (req, res) => {
+    const urls = [
+        'https://portal.novsu.ru/univer/timetable/spo/',
+        'https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=1473211'
+    ];
+
+    const results = [];
+
+    for (const url of urls) {
+        try {
+            const response = await fetchNovsu(url);
+
+            const html = await response.text();
+            const links = extractLinksFromHtml(html, url);
+
+            results.push({
+                requestedUrl: url,
+                status: response.status,
+                finalUrl: response.url,
+                contentType: response.headers.get('content-type'),
+                htmlLength: html.length,
+                title: html.match(/<title[^>]*>(.*?)<\/title>/i)?.[1] || null,
+                linksCount: links.length,
+                links: links.slice(0, 100)
+            });
+
+        } catch (error) {
+            results.push({
+                requestedUrl: url,
+                error: error.message
+            });
+        }
+    }
+
+    res.json(results);
+});
+
 // ================= API РОУТЫ =================
 app.get('/api/changes-list', async (req, res) => {
     try {
