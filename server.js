@@ -277,8 +277,7 @@ function collectDateFilesFromLinks(links, targetArray) {
 
 async function fetchReplacementFilesList() {
     const entryUrls = [
-        'https://portal.novsu.ru/univer/timetable/spo/',
-        'https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=2445999'
+        'https://portal.novsu.ru/univer/timetable/spo/'
     ];
 
     const visitedPages = new Set();
