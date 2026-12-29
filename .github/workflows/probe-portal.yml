@@ -1,0 +1,20 @@
+name: probe-portal
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/probe-portal.yml'
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Probe portal from GitHub runner
+        run: |
+          for u in "https://portal.novsu.ru/univer/timetable/spo/" "https://portal.novsu.ru/npe/files/_timetable/ptk/5951%205952.xls?rnd=901092" "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=1473211" "https://novsu.ru/university/timetable/spo/"; do
+            echo "== $u"
+            code=$(curl -sS -m 25 -L --max-redirs 3 -o /tmp/out -w "%{http_code}|%{size_download}|%{content_type}" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" "$u" 2>&1)
+            echo "RESULT: $code"
+            od -An -tx1 -N 8 /tmp/out 2>/dev/null | tr -d '\n'; echo ""
+            curl -sS -m 10 https://api.ipify.org; echo ""
+          done
