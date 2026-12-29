@@ -4,6 +4,7 @@ const express = require('express');
 const fetch = require('node-fetch');
 const XLSX = require('xlsx');
 const https = require('https');
+const crypto = require('crypto');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -46,8 +47,9 @@ const MAX_CONCURRENT_DOWNLOADS = 5;
 const MAX_FILE_SIZE_BYTES = 15 * 1024 * 1024;
 const MAX_CHANGES_CACHE_ITEMS = 10;
 
-const CHANGES_CACHE_TTL_MS = 30 * 60 * 1000;
-const SCHEDULES_CACHE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
+const CHANGES_CACHE_TTL_MS = 10 * 60 * 1000;
+const SCHEDULES_CACHE_TTL_MS = 6 * 60 * 60 * 1000;
+const SYNC_INTERVAL_MS = 10 * 60 * 1000;
 
 // ================= ОГРАНИЧИТЕЛЬ ЗАПРОСОВ К НОВГУ =================
 
@@ -74,12 +76,15 @@ function releaseNovsuSlot() {
     }
 }
 
-// ================= ТРАНСПОРТ ДО НОВГУ: ПРЯМОЙ → ПРОКСИ GOOGLE TRANSLATE =================
-// Сеть Render не пропускает прямые TCP-соединения к portal.novsu.ru (85.142.15.196),
-// поэтому при недоступности прямого канала запросы идут через translate.goog
-// (он работает и для HTML-страниц, и для бинарных xls/docx).
+// ================= ТРАНСПОРТ ДО НОВГУ =================
+// Сеть Render не пропускает прямые TCP-соединения к portal.novsu.ru (85.142.15.196).
+// Поэтому при недоступности прямого канала все файлы (HTML-страницы, xls, docx замен)
+// берутся из зеркала репозитория (ветка data, которую наполняет GitHub Actions
+// workflow mirror.yml через mirror.js). Дополнительный фолбэк для HTML — прокси
+// Google Translate (для бинарных файлов он не работает: отдаёт 302 на portal).
 
 const TRANSLATE_PROXY_SUFFIX = '.translate.goog';
+const GITHUB_MIRROR_BASE = process.env.NOVSU_MIRROR_BASE || 'https://raw.githubusercontent.com/Dnevnik-PTK/dnevnik/data';
 const NOVSU_DIRECT_COOLDOWN_MS = 30 * 60 * 1000;
 const NOVSU_DIRECT_TIMEOUT_MS = 6000;
 const NOVSU_PROXY_TIMEOUT_MS = 25000;
@@ -96,10 +101,14 @@ const novsuTransport = {
     directFailures: 0,
     proxyRequests: 0,
     proxyFailures: 0,
+    mirrorRequests: 0,
+    mirrorFailures: 0,
     lastDirectError: null,
     lastProxyError: null,
+    lastMirrorError: null,
     lastDirectSuccessAt: null,
-    lastProxySuccessAt: null
+    lastProxySuccessAt: null,
+    lastMirrorSuccessAt: null
 };
 
 function novsuDirectBlocked() {
@@ -167,20 +176,83 @@ function fromTranslateProxy(rawUrl) {
     return `https://${targetHost}${u.pathname}${qs ? '?' + qs : ''}${u.hash}`;
 }
 
-// Ключ для дедупликации файлов: убираем случайный rnd и параметры прокси
+// Ключ для дедупликации файлов: убираем случайный rnd и параметры прокси,
+// сортируем query-параметры и схлопываем двойные слэши в пути
+// (portal отдаёт ссылки вида /i.1473214//?id=...). Должен совпадать с cacheKey() в mirror.js.
 function novsuCacheKey(rawUrl) {
     try {
         const u = new URL(fromTranslateProxy(rawUrl));
         const params = new URLSearchParams(u.search);
 
-        ['rnd', 'r', '_', '_x_tr_sl', '_x_tr_tl', '_x_tr_hl']
+        ['rnd', 'r', '_', '_x_tr_sl', '_x_tr_tl', '_x_tr_hl', '_x_tr_pto', '_x_tr_hist', '_x_tr_enc']
             .forEach(k => params.delete(k));
 
-        const qs = params.toString();
+        const pairs = [...params.entries()].sort((a, b) => {
+            if (a[0] !== b[0]) return a[0] < b[0] ? -1 : 1;
+            return a[1] < b[1] ? -1 : a[1] > b[1] ? 1 : 0;
+        });
+        const qs = new URLSearchParams(pairs).toString();
+        const pathname = u.pathname.replace(/\/{2,}/g, '/');
 
-        return `${u.origin}${u.pathname}${qs ? '?' + qs : ''}`;
+        return `${u.origin}${pathname}${qs ? '?' + qs : ''}`;
     } catch (e) {
         return String(rawUrl || '');
+    }
+}
+
+function isBinaryNovsuUrl(rawUrl) {
+    try {
+        const u = new URL(fromTranslateProxy(rawUrl));
+
+        return /\.(xls|xlsx)$/i.test(u.pathname) || /^\/file\/\d+/i.test(u.pathname);
+    } catch (e) {
+        return false;
+    }
+}
+
+function novsuMirrorFileName(rawUrl) {
+    return crypto.createHash('sha1').update(novsuCacheKey(rawUrl)).digest('hex');
+}
+
+function novsuMirrorUrl(rawUrl) {
+    return `${GITHUB_MIRROR_BASE}/mirror/${novsuMirrorFileName(rawUrl)}`;
+}
+
+async function fetchViaGithubMirror(rawUrl, options = {}) {
+    let target;
+
+    try {
+        target = new URL(fromTranslateProxy(rawUrl));
+    } catch (e) {
+        throw new Error(`Некорректный URL: ${rawUrl}`);
+    }
+
+    if (!/(^|\.)novsu\.ru$/i.test(target.hostname)) {
+        throw new Error(`Зеркало хранит только ресурсы novsu.ru (${target.hostname})`);
+    }
+
+    const mirrorUrl = novsuMirrorUrl(rawUrl);
+    const timeout = Math.max(Number(options.timeout) || 0, NOVSU_PROXY_TIMEOUT_MS);
+
+    novsuTransport.mirrorRequests++;
+
+    try {
+        const res = await fetchNovsuRaw(mirrorUrl, { ...options, timeout }, timeout);
+
+        if (!res.ok) {
+            console.warn('[MIRROR] В зеркале нет файла:', rawUrl, '→', mirrorUrl, `(HTTP ${res.status})`);
+            throw new Error(`В зеркале GitHub нет файла (HTTP ${res.status})`);
+        }
+
+        novsuTransport.lastMirrorSuccessAt = new Date().toISOString();
+
+        return res;
+
+    } catch (e) {
+        novsuTransport.mirrorFailures++;
+        novsuTransport.lastMirrorError = e.message;
+
+        throw new Error(`Зеркало GitHub: ${e.message}`);
     }
 }
 
@@ -236,6 +308,18 @@ async function fetchViaTranslateProxy(url, options = {}) {
 }
 
 async function fetchNovsu(url, options = {}) {
+    let parsedUrl;
+
+    try {
+        parsedUrl = new URL(url);
+    } catch (e) {
+        throw new Error(`Некорректный URL: ${url}`);
+    }
+
+    if (parsedUrl.protocol !== 'http:' && parsedUrl.protocol !== 'https:') {
+        throw new Error(`Неподдерживаемая схема URL: ${parsedUrl.protocol}`);
+    }
+
     // 1) Ссылка уже ведёт на прокси-домен Google Translate — скачиваем напрямую
     if (isTranslateProxyUrl(url)) {
         return fetchViaTranslateProxy(url, options);
@@ -267,7 +351,23 @@ async function fetchNovsu(url, options = {}) {
         }
     }
 
-    // 3) Фолбэк: прокси Google Translate
+    // 3) Фолбэк: зеркало GitHub Actions (ветка data)
+    try {
+        const res = await fetchViaGithubMirror(url, options);
+        novsuTransport.mode = 'github-mirror';
+        return res;
+    } catch (mirrorError) {
+        // Бинарные файлы прокси Google Translate не отдаёт (302 на portal),
+        // поэтому через прокси пробуем только HTML-страницы novsu.ru
+        if (isBinaryNovsuUrl(url) || !/(^|\.)novsu\.ru$/i.test(parsedUrl.hostname)) {
+            throw new Error(
+                `НовГУ недоступен: прямой канал — ${novsuTransport.lastDirectError || 'не пробовали'}; ` +
+                `зеркало — ${mirrorError.message}`
+            );
+        }
+    }
+
+    // 4) Фолбэк для HTML: прокси Google Translate
     return fetchViaTranslateProxy(url, options);
 }
 
@@ -1127,7 +1227,7 @@ async function syncAllDataFromNovsu() {
 
     try {
 
-        // 1. Замены проверяем каждые 30 минут
+        // 1. Замены проверяем каждые 10 минут (CHANGES_CACHE_TTL_MS)
 
         const chgFiles = await fetchReplacementFilesList()
             .catch(() => []);
@@ -1163,7 +1263,7 @@ async function syncAllDataFromNovsu() {
             lastCacheUpdate = new Date().toISOString();
         }
 
-        // 2. Расписания обновляем раз в 7 дней
+        // 2. Расписания обновляем раз в 6 часов (SCHEDULES_CACHE_TTL_MS)
 
         const needScheduleSync =
             scheduleCache.size === 0 ||
@@ -1172,9 +1272,9 @@ async function syncAllDataFromNovsu() {
                 SCHEDULES_CACHE_TTL_MS
             );
 
-        // В прокси-режиме не качаем все xls разом (риск лимитов Google Translate):
-        // расписание нужной группы загружается по запросу /api/schedule/:group
-        if (needScheduleSync && !novsuDirectBlocked()) {
+        // В режиме зеркала GitHub все xls качаются с raw.githubusercontent.com (CDN),
+        // а не с portal.novsu.ru, поэтому массовая загрузка безопасна
+        if (needScheduleSync) {
             const pagesToScan = [
                 'https://portal.novsu.ru/univer/timetable/spo/i.1473214/',
                 'https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=2445999',
@@ -1285,7 +1385,7 @@ async function syncAllDataFromNovsu() {
 
 setInterval(
     syncAllDataFromNovsu,
-    30 * 60 * 1000
+    SYNC_INTERVAL_MS
 );
 
 // ================= API РОУТЫ =================
@@ -1509,8 +1609,12 @@ app.get('/ping', (req, res) => {
             proxyFailures: novsuTransport.proxyFailures,
             lastDirectError: novsuTransport.lastDirectError,
             lastProxyError: novsuTransport.lastProxyError,
+            mirrorRequests: novsuTransport.mirrorRequests,
+            mirrorFailures: novsuTransport.mirrorFailures,
+            lastMirrorError: novsuTransport.lastMirrorError,
             lastDirectSuccessAt: novsuTransport.lastDirectSuccessAt,
-            lastProxySuccessAt: novsuTransport.lastProxySuccessAt
+            lastProxySuccessAt: novsuTransport.lastProxySuccessAt,
+            lastMirrorSuccessAt: novsuTransport.lastMirrorSuccessAt
         },
 
         heapUsedMB:
