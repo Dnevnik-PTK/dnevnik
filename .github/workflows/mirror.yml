@@ -1,0 +1,44 @@
+name: mirror-portal
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'mirror.js'
+      - '.github/workflows/mirror.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-portal
+  cancel-in-progress: true
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Crawl portal.novsu.ru and build mirror
+        run: node mirror.js mirror-out
+
+      - name: Publish mirror to data branch
+        run: |
+          cd mirror-out
+          git init -q -b data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "mirror $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
