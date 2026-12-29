@@ -74,18 +74,201 @@ function releaseNovsuSlot() {
     }
 }
 
-async function fetchNovsu(url, options = {}) {
+// ================= ТРАНСПОРТ ДО НОВГУ: ПРЯМОЙ → ПРОКСИ GOOGLE TRANSLATE =================
+// Сеть Render не пропускает прямые TCP-соединения к portal.novsu.ru (85.142.15.196),
+// поэтому при недоступности прямого канала запросы идут через translate.goog
+// (он работает и для HTML-страниц, и для бинарных xls/docx).
+
+const TRANSLATE_PROXY_SUFFIX = '.translate.goog';
+const NOVSU_DIRECT_COOLDOWN_MS = 30 * 60 * 1000;
+const NOVSU_DIRECT_TIMEOUT_MS = 6000;
+const NOVSU_PROXY_TIMEOUT_MS = 25000;
+
+let novsuDirectBlockedUntil = 0;
+
+// Для локальной проверки прокси-режима: NOVSU_FORCE_PROXY=1
+if (process.env.NOVSU_FORCE_PROXY === '1') {
+    novsuDirectBlockedUntil = Date.now() + 365 * 24 * 60 * 60 * 1000;
+}
+
+const novsuTransport = {
+    mode: process.env.NOVSU_FORCE_PROXY === '1' ? 'translate-proxy' : 'direct',
+    directFailures: 0,
+    proxyRequests: 0,
+    proxyFailures: 0,
+    lastDirectError: null,
+    lastProxyError: null,
+    lastDirectSuccessAt: null,
+    lastProxySuccessAt: null
+};
+
+function novsuDirectBlocked() {
+    return Date.now() < novsuDirectBlockedUntil;
+}
+
+function isTranslateProxyUrl(url) {
+    try {
+        return new URL(url).hostname.toLowerCase().endsWith(TRANSLATE_PROXY_SUFFIX);
+    } catch (e) {
+        return false;
+    }
+}
+
+function toTranslateProxy(rawUrl) {
+    const u = new URL(rawUrl);
+
+    if (u.hostname.toLowerCase().endsWith(TRANSLATE_PROXY_SUFFIX)) {
+        return u.href;
+    }
+
+    const params = new URLSearchParams(u.search);
+    params.delete('_x_tr_sl');
+    params.delete('_x_tr_tl');
+    params.delete('_x_tr_hl');
+    params.set('_x_tr_sl', 'ru');
+    params.set('_x_tr_tl', 'en');
+    params.set('_x_tr_hl', 'en');
+
+    const proxyHost = u.hostname.toLowerCase().replace(/[^a-z0-9]+/g, '-') + TRANSLATE_PROXY_SUFFIX;
+
+    return `https://${proxyHost}${u.pathname}?${params.toString()}`;
+}
+
+// Обратное преобразование: ссылки из проксированного HTML снова указывают на portal.novsu.ru
+function fromTranslateProxy(rawUrl) {
+    let u;
+
+    try {
+        u = new URL(rawUrl);
+    } catch (e) {
+        return String(rawUrl || '');
+    }
+
+    const host = u.hostname.toLowerCase();
+
+    if (!host.endsWith(TRANSLATE_PROXY_SUFFIX)) {
+        return u.href;
+    }
+
+    // portal-novsu-ru.translate.goog → portal.novsu.ru
+    const base = host
+        .slice(0, -TRANSLATE_PROXY_SUFFIX.length)
+        .replace(/-novsu-ru$/, '');
+
+    const targetHost = `${base.replace(/-/g, '.')}.novsu.ru`;
+
+    const params = new URLSearchParams(u.search);
+
+    ['_x_tr_sl', '_x_tr_tl', '_x_tr_hl', '_x_tr_pto', '_x_tr_hist', '_x_tr_enc']
+        .forEach(k => params.delete(k));
+
+    const qs = params.toString();
+
+    return `https://${targetHost}${u.pathname}${qs ? '?' + qs : ''}${u.hash}`;
+}
+
+// Ключ для дедупликации файлов: убираем случайный rnd и параметры прокси
+function novsuCacheKey(rawUrl) {
+    try {
+        const u = new URL(fromTranslateProxy(rawUrl));
+        const params = new URLSearchParams(u.search);
+
+        ['rnd', 'r', '_', '_x_tr_sl', '_x_tr_tl', '_x_tr_hl']
+            .forEach(k => params.delete(k));
+
+        const qs = params.toString();
+
+        return `${u.origin}${u.pathname}${qs ? '?' + qs : ''}`;
+    } catch (e) {
+        return String(rawUrl || '');
+    }
+}
+
+async function fetchNovsuRaw(url, options = {}, timeout = 12000) {
     await acquireNovsuSlot();
 
     try {
         return await fetch(url, {
             headers: BROWSER_HEADERS,
-            timeout: 12000,
-            ...options
+            ...options,
+            timeout
         });
     } finally {
         releaseNovsuSlot();
     }
+}
+
+async function fetchViaTranslateProxy(url, options = {}) {
+    const proxyUrl = isTranslateProxyUrl(url) ? url : toTranslateProxy(url);
+    const timeout = Math.max(Number(options.timeout) || 0, NOVSU_PROXY_TIMEOUT_MS);
+
+    let lastError = null;
+
+    for (let attempt = 1; attempt <= 2; attempt++) {
+        novsuTransport.proxyRequests++;
+
+        try {
+            const res = await fetchNovsuRaw(proxyUrl, { ...options, timeout }, timeout);
+
+            if ([429, 500, 502, 503].includes(res.status) && attempt < 2) {
+                await new Promise(r => setTimeout(r, 1500));
+                continue;
+            }
+
+            novsuTransport.lastProxySuccessAt = new Date().toISOString();
+            return res;
+
+        } catch (e) {
+            lastError = e;
+            novsuTransport.proxyFailures++;
+            novsuTransport.lastProxyError = e.message;
+
+            if (attempt < 2) {
+                await new Promise(r => setTimeout(r, 1500));
+            }
+        }
+    }
+
+    throw new Error(
+        `НовГУ недоступен: прямой канал — ${novsuTransport.lastDirectError || 'не пробовали'}; ` +
+        `прокси — ${lastError ? lastError.message : 'ошибка ответа'}`
+    );
+}
+
+async function fetchNovsu(url, options = {}) {
+    // 1) Ссылка уже ведёт на прокси-домен Google Translate — скачиваем напрямую
+    if (isTranslateProxyUrl(url)) {
+        return fetchViaTranslateProxy(url, options);
+    }
+
+    // 2) Прямой запрос, пока не выяснено, что сеть Render его блокирует
+    if (!novsuDirectBlocked()) {
+        const timeout = Math.min(Number(options.timeout) || 12000, NOVSU_DIRECT_TIMEOUT_MS);
+
+        try {
+            const res = await fetchNovsuRaw(url, { ...options, timeout }, timeout);
+
+            novsuTransport.mode = 'direct';
+            novsuTransport.directFailures = 0;
+            novsuTransport.lastDirectSuccessAt = new Date().toISOString();
+
+            return res;
+
+        } catch (e) {
+            novsuDirectBlockedUntil = Date.now() + NOVSU_DIRECT_COOLDOWN_MS;
+            novsuTransport.directFailures++;
+            novsuTransport.lastDirectError = e.message;
+            novsuTransport.mode = 'translate-proxy';
+
+            console.warn(
+                '[NOVSU] Прямое соединение недоступно:', e.message,
+                '→ переходим на прокси Google Translate'
+            );
+        }
+    }
+
+    // 3) Фолбэк: прокси Google Translate
+    return fetchViaTranslateProxy(url, options);
 }
 
 // ================= ДИАГНОСТИКА СОЕДИНЕНИЯ =================
@@ -243,7 +426,7 @@ function extractLinksFromHtml(html, baseUrl) {
         ) continue;
 
         try {
-            const fullUrl = new URL(rawHref, baseUrl).href;
+            const fullUrl = fromTranslateProxy(new URL(rawHref, baseUrl).href);
 
             links.push({
                 href: rawHref,
@@ -439,7 +622,20 @@ const MONTH_STEMS = [
     { rx: /сентябр/i, m: 8 },
     { rx: /октябр/i, m: 9 },
     { rx: /ноябр/i, m: 10 },
-    { rx: /декабр/i, m: 11 }
+    { rx: /декабр/i, m: 11 },
+    // английские названия (на случай, если прокси Google переведёт текст ссылки)
+    { rx: /january/i, m: 0 },
+    { rx: /february/i, m: 1 },
+    { rx: /\bmarch\b/i, m: 2 },
+    { rx: /\bapril\b/i, m: 3 },
+    { rx: /\bmay\b/i, m: 4 },
+    { rx: /\bjune\b/i, m: 5 },
+    { rx: /\bjuly\b/i, m: 6 },
+    { rx: /august/i, m: 7 },
+    { rx: /september/i, m: 8 },
+    { rx: /october/i, m: 9 },
+    { rx: /november/i, m: 10 },
+    { rx: /december/i, m: 11 }
 ];
 
 function parseMonthFolderScore(text) {
@@ -562,7 +758,7 @@ async function fetchReplacementFilesList() {
     }
 
     const ptkRootLinks = allDiscoveredLinks.filter(
-        l => /^птк$/i.test(l.text.trim())
+        l => /^(птк|ptk)$/i.test(l.text.trim())
     );
 
     for (const ptkLink of ptkRootLinks) {
@@ -805,6 +1001,8 @@ async function fetchAndCacheGroupSchedule(targetGroup) {
                     const combined =
                         `${link.text} ${decodeURIComponent(link.url)}`;
 
+                    const key = novsuCacheKey(link.url);
+
                     if (
                         /\b\d{1,2}\.\d{1,2}\.\d{2,4}\b/
                             .test(link.text)
@@ -814,18 +1012,18 @@ async function fetchAndCacheGroupSchedule(targetGroup) {
                         link.text.trim() === targetGroup ||
                         exactRegex.test(combined)
                     ) {
-                        if (!seenUrls.has(link.url)) {
+                        if (!seenUrls.has(key)) {
                             candidates.unshift(link);
-                            seenUrls.add(link.url);
+                            seenUrls.add(key);
                         }
 
                     } else if (
                         prefix3.length === 3 &&
                         prefixRegex.test(combined)
                     ) {
-                        if (!seenUrls.has(link.url)) {
+                        if (!seenUrls.has(key)) {
                             candidates.push(link);
-                            seenUrls.add(link.url);
+                            seenUrls.add(key);
                         }
                     }
                 }
@@ -974,7 +1172,9 @@ async function syncAllDataFromNovsu() {
                 SCHEDULES_CACHE_TTL_MS
             );
 
-        if (needScheduleSync) {
+        // В прокси-режиме не качаем все xls разом (риск лимитов Google Translate):
+        // расписание нужной группы загружается по запросу /api/schedule/:group
+        if (needScheduleSync && !novsuDirectBlocked()) {
             const pagesToScan = [
                 'https://portal.novsu.ru/univer/timetable/spo/i.1473214/',
                 'https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=2445999',
@@ -1009,11 +1209,13 @@ async function syncAllDataFromNovsu() {
                                 /\b[2-9]\d{3}\b/.test(link.text) ||
                                 /\.(xlsx?|xls)($|\?)/i.test(link.url)
                             ) {
-                                if (!excelUrls.has(link.url)) {
-                                    excelUrls.set(
-                                        link.url,
-                                        link.text
-                                    );
+                                const key = novsuCacheKey(link.url);
+
+                                if (!excelUrls.has(key)) {
+                                    excelUrls.set(key, {
+                                        url: link.url,
+                                        label: link.text
+                                    });
                                 }
                             }
                         }
@@ -1023,13 +1225,13 @@ async function syncAllDataFromNovsu() {
             );
 
             const excelEntries = Array.from(
-                excelUrls.entries()
+                excelUrls.values()
             );
 
             let updatedSchedulesCount = 0;
 
             await Promise.allSettled(
-                excelEntries.map(async ([url, label]) => {
+                excelEntries.map(async ({ url, label }) => {
                     try {
                         const fileRes = await fetchNovsu(url, {
                             timeout: 15000
@@ -1095,7 +1297,9 @@ app.get('/api/network-test', async (req, res) => {
         'https://example.com/',
         'https://portal.novsu.ru/',
         'https://portal.novsu.ru/univer/timetable/spo/',
-        'https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=1473211'
+        'https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=1473211',
+        toTranslateProxy('https://portal.novsu.ru/univer/timetable/spo/'),
+        toTranslateProxy('https://portal.novsu.ru/npe/files/_timetable/ptk/5951%205952.xls')
     ];
 
     const results = [];
@@ -1106,6 +1310,14 @@ app.get('/api/network-test', async (req, res) => {
 
     res.json({
         timestamp: new Date().toISOString(),
+        transport: {
+            mode: novsuTransport.mode,
+            directBlocked: novsuDirectBlocked(),
+            directBlockedUntil: novsuDirectBlockedUntil
+                ? new Date(novsuDirectBlockedUntil).toISOString()
+                : null,
+            ...novsuTransport
+        },
         results
     });
 });
@@ -1164,7 +1376,13 @@ app.get('/api/changes', async (req, res) => {
 
         const parsedUrl = new URL(targetUrl);
 
-        if (!parsedUrl.hostname.endsWith('novsu.ru')) {
+        if (
+            !parsedUrl.hostname.endsWith('novsu.ru') &&
+            !(
+                parsedUrl.hostname.endsWith(TRANSLATE_PROXY_SUFFIX) &&
+                /novsu/i.test(parsedUrl.hostname)
+            )
+        ) {
             return res.status(403).json({
                 error: 'Разрешена загрузка только с домена novsu.ru'
             });
@@ -1282,6 +1500,18 @@ app.get('/ping', (req, res) => {
         lastCacheUpdate,
 
         lastSchedulesUpdate,
+
+        novsuTransport: {
+            mode: novsuTransport.mode,
+            directBlocked: novsuDirectBlocked(),
+            directFailures: novsuTransport.directFailures,
+            proxyRequests: novsuTransport.proxyRequests,
+            proxyFailures: novsuTransport.proxyFailures,
+            lastDirectError: novsuTransport.lastDirectError,
+            lastProxyError: novsuTransport.lastProxyError,
+            lastDirectSuccessAt: novsuTransport.lastDirectSuccessAt,
+            lastProxySuccessAt: novsuTransport.lastProxySuccessAt
+        },
 
         heapUsedMB:
             Math.round(
