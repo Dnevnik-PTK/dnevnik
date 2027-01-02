@@ -1,0 +1,1754 @@
+{
+ "generatedAt": "2027-01-02T14:45:19.066Z",
+ "source": "https://portal.novsu.ru",
+ "pages": 13,
+ "pagesFailed": 0,
+ "binaries": 205,
+ "binariesFailed": 1,
+ "entries": [
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/",
+   "sha1": "41ec44a89175b7479b376f54b8f6bd4ddd38cfca",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/",
+   "size": 72290,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=1473211",
+   "sha1": "1304fdab9d9f876db9504aa1b0d749ed02dc030c",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=1473211",
+   "size": 73322,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/",
+   "sha1": "90a1168bdd9c20e5ab86f9b7c514a525387309c3",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/",
+   "size": 72278,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=1473210",
+   "sha1": "7f1218c3cbb91cba55a31a467f4f64267ec734d5",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=1473210",
+   "size": 72278,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=2421463",
+   "sha1": "a25a4a4c7268a1323157fdb7205540e7de608308",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=2421463",
+   "size": 82373,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=1473213",
+   "sha1": "7b70047c2afa424cd2f823900324d995e66157ab",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=1473213",
+   "size": 70258,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=1473212",
+   "sha1": "b5d52fd431e56370ae2625c63b15f0b67d4965ef",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=1473212",
+   "size": 71613,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=2494286",
+   "sha1": "17810e764f834143c552193beae575caae9ea7bf",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=2494286",
+   "size": 75400,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=2509017",
+   "sha1": "152cd84f7bed22a4f79db73d4e91d1e299e5f917",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=2509017",
+   "size": 71689,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=2467584",
+   "sha1": "b57347536b05aec9ae927eb9269d2a7159a1b55d",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=2467584",
+   "size": 79494,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=2445999",
+   "sha1": "8b64212730bf141f1d341b4cc3eafd52bf3eb2ae",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=2445999",
+   "size": 81122,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=2445998",
+   "sha1": "469fef1c3fdf563eac1e935f3b911be7febec21f",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=2445998",
+   "size": 70251,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/univer/timetable/spo/i.1473214/?id=1681607",
+   "sha1": "82f12714e725a0f45ed26f42d28036362a3f0959",
+   "url": "https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=1681607",
+   "size": 75180,
+   "contentType": "text/html; charset=utf-8",
+   "kind": "page"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6791%206792.xls",
+   "sha1": "7e944a8530d87ed685d1bf52e8d71ca1277baf0f",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6791%206792.xls?rnd=591221",
+   "size": 38912,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6781%206782.xls",
+   "sha1": "829e143c197e815aac8e1e5d8e456d71fe2effcb",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6781%206782.xls?rnd=920780",
+   "size": 37888,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6910.xls",
+   "sha1": "af1999046b78bb899b948cc05101a341465a85c5",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6910.xls?rnd=864350",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6901.xls",
+   "sha1": "7d663f11274a0ebe60563edcd5126763d31bbb59",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6901.xls?rnd=913734",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6921%206922.xls",
+   "sha1": "0be3f4a4e5f643c67fb2098d230215d2ad099559",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6921%206922.xls?rnd=518440",
+   "size": 38912,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6941%206942.xls",
+   "sha1": "93c3d4e4575ef72392c6bcdf8d32149369297e6a",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6941%206942.xls?rnd=972719",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6911.xls",
+   "sha1": "79753cdb61816f11a489c0f310ed60d71b104c5d",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6911.xls?rnd=276644",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6951%206952.xls",
+   "sha1": "40b03ef1024c06665cc6ea1d5c4c6bb6bf6bc9a7",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6951%206952.xls?rnd=422089",
+   "size": 39424,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6912.xls",
+   "sha1": "f3182a10de66c75f2aaf01e34ec320e979016183",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6912.xls?rnd=639959",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6953.xls",
+   "sha1": "97f27a4a5598389102ff2bc859ef91173a93abb9",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6953.xls?rnd=912071",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6931.xls",
+   "sha1": "8d2df320cb8246b33abb59328f300073792aa817",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6931.xls?rnd=913077",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6913%206914.xls",
+   "sha1": "fc9e32829a680620c92227360ddae5729271e1f5",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6913%206914.xls?rnd=158060",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6961%206962.xls",
+   "sha1": "97d9e050579ca8d25a3541377306b5041a803f45",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6961%206962.xls?rnd=228252",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5981%206983.xls",
+   "sha1": "8b644fd07ce0e60ae280d62cd474abb8d8f6cecd",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5981%206983.xls?rnd=431004",
+   "size": 37888,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6981%206982.xls",
+   "sha1": "bd56b6131b469deaa574a8c77d0461ecaeb19593",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6981%206982.xls?rnd=45499",
+   "size": 38400,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6991%206992.xls",
+   "sha1": "b0a287ecbbd2136f9d12a0457f9dc2d4464fccb1",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6991%206992.xls?rnd=355375",
+   "size": 38400,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5791%205794.xls",
+   "sha1": "ec4c1d15a281dcd5cb95e0c0df448c3b731f33c4",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5791%205794.xls?rnd=404989",
+   "size": 39424,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6993.xls",
+   "sha1": "78ac97fcd2e2f2349f992f3f64648d5fe5b2dad5",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6993.xls?rnd=491655",
+   "size": 35328,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/6996%206997.xls",
+   "sha1": "b4065909a83fdb8ae8198875c5dadb1db90900bb",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/6996%206997.xls?rnd=465971",
+   "size": 38400,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5793.xls",
+   "sha1": "e9d4f8751ef9ea4aab506ed9148ac4cdbd0e33cd",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5793.xls?rnd=771830",
+   "size": 36864,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5911.xls",
+   "sha1": "97f35124d5b4c24e2721aca9739f3a422ab77011",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5911.xls?rnd=431899",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5912.xls",
+   "sha1": "37fc3a9de15ae5017de3554e51d2339ccaf2c7c3",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5912.xls?rnd=990772",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5913.xls",
+   "sha1": "05d703a7b8854bb2fd2314655dcc8b2422ffe732",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5913.xls?rnd=860560",
+   "size": 36864,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5901.xls",
+   "sha1": "2a77f0a4a892e1a5a0a36c0120c238695d201099",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5901.xls?rnd=996210",
+   "size": 36864,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5781%205782.xls",
+   "sha1": "e6970028d1f967cf2eef5c343ab51d35390de461",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5781%205782.xls?rnd=851050",
+   "size": 39424,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5914.xls",
+   "sha1": "d466241fd3c7db16dc1a7985b3c829d9fe92ea00",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5914.xls?rnd=708542",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5915.xls",
+   "sha1": "e83c006e8cee9727e61924b058ef0d03978f5a44",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5915.xls?rnd=630731",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5921%205922.xls",
+   "sha1": "4128a42681773c55b3a2aa9c03bd539e52891ad2",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5921%205922.xls?rnd=18619",
+   "size": 39424,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5941%205942.xls",
+   "sha1": "bd03f04edfcc9a499f7f400092b706de1678a63c",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5941%205942.xls?rnd=23864",
+   "size": 37376,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5931%205932.xls",
+   "sha1": "993532e1cfe5362c60779f1c0c60df0dc9d23d4d",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5931%205932.xls?rnd=149170",
+   "size": 36864,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5951%205952.xls",
+   "sha1": "a3c65c6e4f0190516bc7a40531b1020ce822f671",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5951%205952.xls?rnd=182727",
+   "size": 38912,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5953.xls",
+   "sha1": "89d21738948cfe9f078e9f9858725cb0d09ad668",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5953.xls?rnd=668513",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5991.xls",
+   "sha1": "f4a9038e90fbdefdea3f416896f9e84c26ea818f",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5991.xls?rnd=140296",
+   "size": 35328,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5992.xls",
+   "sha1": "934c1979d6fb6c5768fead8c36289a4c4629029d",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5992.xls?rnd=143852",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5993.xls",
+   "sha1": "50cd0a078b34e70c9a2595a897ca6daf3f04a2c5",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5993.xls?rnd=902716",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5961%205962%204961%203961.xls",
+   "sha1": "9b62fa812dba42398cc63a7b26ff8e5bedb6105a",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5961%205962%204961%203961.xls?rnd=94798",
+   "size": 53248,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5994.xls",
+   "sha1": "cb7dd1fb72580667e769e042aacd7f68d3fd0ef4",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5994.xls?rnd=495671",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/5996.xls",
+   "sha1": "e9e159fefad607e98b8b5c3ac0bf5eceb14a1608",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/5996.xls?rnd=232836",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4911.xls",
+   "sha1": "150266937f69f8fed5e7c989ce51ccdaecd471f9",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4911.xls?rnd=63549",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4913.xls",
+   "sha1": "0b56a4c602fd137ed3511fd694b074676008f2d3",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4913.xls?rnd=514222",
+   "size": 36864,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4781%204782.xls",
+   "sha1": "a50aa1458e4d166e172d44dcd7410817679042bc",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4781%204782.xls?rnd=394371",
+   "size": 37376,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4791%204792.xls",
+   "sha1": "495fa8ee2b1f13ece069edf6524499c10bd65c2e",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4791%204792.xls?rnd=109234",
+   "size": 38912,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4914.xls",
+   "sha1": "03b05ba86415b54f2f5cf7461581c1b8da7a486c",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4914.xls?rnd=17250",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4921%204922.xls",
+   "sha1": "1d092481fa97a128c777575eb24f1883771b5f8e",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4921%204922.xls?rnd=140586",
+   "size": 39424,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4931.xls",
+   "sha1": "45baaefc9e534fb302b6676393f1fcd0422d1171",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4931.xls?rnd=449148",
+   "size": 34816,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4941.xls",
+   "sha1": "599a0a37ed313d2a7ae03c07b787565c70d4f363",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4941.xls?rnd=131358",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4992.xls",
+   "sha1": "74ef42d3edf6c0fbd46a2c464009465fbdfb7703",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4992.xls?rnd=292340",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4953.xls",
+   "sha1": "567a2bf5ae78dfd68322075a483be8825454bad0",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4953.xls?rnd=762089",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4981%204982.xls",
+   "sha1": "019d28dcb2f441d9b78fb718746877c15f48d6fb",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4981%204982.xls?rnd=268477",
+   "size": 38400,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4996%203992.xls",
+   "sha1": "706e3632695d7d9f84e767891bab421b1c1c8ee8",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4996%203992.xls?rnd=738292",
+   "size": 36864,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4991.xls",
+   "sha1": "89ba7b18af1f7b172545ae1c27c7b0457f630486",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4991.xls?rnd=835175",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4993.xls",
+   "sha1": "ebc7dee8039053177db560a91924ee9bb59b9b02",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4993.xls?rnd=33147",
+   "size": 35328,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4951%204952.xls",
+   "sha1": "7cfebef86e762fa6cba749ab3dd00b44b740dcef",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4951%204952.xls?rnd=370991",
+   "size": 39424,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/4994.xls",
+   "sha1": "1e779cdb62d7e8463de832e8963d22a3fcc6a669",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/4994.xls?rnd=17902",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3781%203782.xls",
+   "sha1": "255803d866f210e95c39c8d064a392fe08e5fd10",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3781%203782.xls?rnd=701659",
+   "size": 38912,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3791%203792.xls",
+   "sha1": "02a5efccba196fb7e030850c0d54a10c396d55a6",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3791%203792.xls?rnd=412495",
+   "size": 38912,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3911.xls",
+   "sha1": "a9c2b069def947af0d2111bb497c281bfcd4fb2d",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3911.xls?rnd=252995",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3915.xls",
+   "sha1": "f403b8d32f9ce919f0044126f4689cec29dbd216",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3915.xls?rnd=76087",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3921.xls",
+   "sha1": "d944d672ee8118c5215e2409cabca2687ab5a1c9",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3921.xls?rnd=748665",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3951%203952.xls",
+   "sha1": "e5e595b9abfb8fe79036996e58b1460caa03773f",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3951%203952.xls?rnd=789183",
+   "size": 39936,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3913.xls",
+   "sha1": "6ddb7b41a2503b9a1602b09883c712825560a06a",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3913.xls?rnd=556347",
+   "size": 36864,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3953%203954.xls",
+   "sha1": "abdabfefe96b6e660a3b5a54f86b037c4e2f1536",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3953%203954.xls?rnd=710306",
+   "size": 39936,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3981%203982.xls",
+   "sha1": "b344a8e1d20b5cce859f9941c38a5059cb7ad7c8",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3981%203982.xls?rnd=773854",
+   "size": 38400,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3983.xls",
+   "sha1": "ed28d336d77bb56909d8c45616b46e6ae6b50f8a",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3983.xls?rnd=733128",
+   "size": 34816,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3991.xls",
+   "sha1": "3552ac974a49fb0fa05ed4d8fb424304486bbd9c",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3991.xls?rnd=914440",
+   "size": 35840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptk/3993.xls",
+   "sha1": "e8ce85cb0d187b3c0594aab5898137e349d94360",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptk/3993.xls?rnd=182276",
+   "size": 36352,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/6871_6872_6873_6895.xls",
+   "sha1": "f6b2d0dd76dc4e34f03ee3ca705f35f7b48947f8",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/6871_6872_6873_6895.xls?rnd=45797",
+   "size": 171008,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/6881_6882_6883.xls",
+   "sha1": "642509497606350d07bf29b3fe9dbe7ecec77fae",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/6881_6882_6883.xls?rnd=339965",
+   "size": 167936,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/6884.xls",
+   "sha1": "dfc958b975842b1df99c621a88cc5b9b004cd579",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/6884.xls?rnd=807886",
+   "size": 163840,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/6874_6875.xls",
+   "sha1": "153bca03c9c58a7cd62fda80ad6fe2c320e5a08a",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/6874_6875.xls?rnd=294059",
+   "size": 163328,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/5871_5872_5873_5895.xls",
+   "sha1": "cdca95a129c0441234d6d4f4c492bf322cf95d58",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/5871_5872_5873_5895.xls?rnd=683669",
+   "size": 168960,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/5874.xls",
+   "sha1": "e0fa1a5cc74f0455dd8f8a84419101c9b072d031",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/5874.xls?rnd=608442",
+   "size": 156672,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/4874.xls",
+   "sha1": "657a7a48f57040c3e93432df9415877761eaed77",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/4874.xls?rnd=752290",
+   "size": 162816,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/4884_4885.xls",
+   "sha1": "c320b9d5dcc4d77f3e06cb029e642c4deaf34bc3",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/4884_4885.xls?rnd=639073",
+   "size": 172032,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/5891_5892.xls",
+   "sha1": "778480179a99d2b1037f7e7a9f222a1bbe60b27d",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/5891_5892.xls?rnd=518843",
+   "size": 163328,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/4871_4872_4873.xls",
+   "sha1": "179244bbc654256bc81681e0706f68b987340707",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/4871_4872_4873.xls?rnd=900782",
+   "size": 171520,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/5884_5885.xls",
+   "sha1": "da23d860e599f356cad8fe063b96264e249720e4",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/5884_5885.xls?rnd=719144",
+   "size": 161280,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6807.xls",
+   "sha1": "7c2dcc35d06987b9c48cf1bb9a6daff1afceb7ce",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6807.xls?rnd=649442",
+   "size": 32768,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6808.xls",
+   "sha1": "eebe17237c1c6f330a7ba3baab5c47b033f7dd37",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6808.xls?rnd=51568",
+   "size": 31744,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/4881_4882_4883.xls",
+   "sha1": "25e0ab64843518b0f1f16b3d445db21c74e7fe3a",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/4881_4882_4883.xls?rnd=536744",
+   "size": 167424,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6927.xls",
+   "sha1": "e06a54fce0ba7fecc7da18dfa2529cb48904b8ac",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6927.xls?rnd=627319",
+   "size": 34816,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6977.xls",
+   "sha1": "4df2639dc3326133ff2623bdaaf1005d429830a3",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6977.xls?rnd=607914",
+   "size": 33792,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5807.xls",
+   "sha1": "c4b4b5843d8468e5a12c75dd2d9bd12c35c439d2",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5807.xls?rnd=651102",
+   "size": 31744,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5808.xls",
+   "sha1": "62e223c12fb3d0d64d6188e55319bff48f8019ce",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5808.xls?rnd=397096",
+   "size": 31232,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6928.xls",
+   "sha1": "f76b405db4cf1fa78ee6d1c53bb5727d98859861",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6928.xls?rnd=902437",
+   "size": 32256,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6998.xls",
+   "sha1": "d8505668c8248d19521c9d5dee7dc4a33a876335",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/6998.xls?rnd=703406",
+   "size": 34304,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5998.xls",
+   "sha1": "4af75dc6d82458b15685f2f0ef9273ea55130b46",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5998.xls?rnd=889740",
+   "size": 35328,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5927.xls",
+   "sha1": "395665dc93ef29ae38d1052cd76bd7bc8ff888da",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5927.xls?rnd=173863",
+   "size": 32768,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/medcol/3871_3872.xls",
+   "sha1": "a790a6462cf6e0c688511d1705918a92e69bbaf7",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/medcol/3871_3872.xls?rnd=453949",
+   "size": 174592,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5928.xls",
+   "sha1": "907c016e16b495b717308e7d2faf378bbcaee862",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5928.xls?rnd=361407",
+   "size": 33792,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5977.xls",
+   "sha1": "8088b554f0fa508661224708128fe4c715c27d0d",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/5977.xls?rnd=295512",
+   "size": 33280,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/4928.xls",
+   "sha1": "d30106e0ab283bd3b2949d68ca7a565bcf764965",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/4928.xls?rnd=622867",
+   "size": 32256,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/4807.xls",
+   "sha1": "15af29f3a7a6d55fc2f306307d61beb07cb6bd60",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/4807.xls?rnd=135260",
+   "size": 31232,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/4977.xls",
+   "sha1": "35c5dc21fc7bee79d572a4913bfe8e197deb28b6",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/4977.xls?rnd=49699",
+   "size": 33792,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/4927.xls",
+   "sha1": "c53621b18d9afd6950ed51317273ba2783c4c8aa",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/4927.xls?rnd=708149",
+   "size": 33792,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/3998.xls",
+   "sha1": "caed73cb1fa4906c899fe51c6b24b62409f6e986",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/3998.xls?rnd=925277",
+   "size": 31744,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/4998.xls",
+   "sha1": "317824d34872346800f21caca96998d4994fe1a4",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/4998.xls?rnd=631218",
+   "size": 34304,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/3927.xls",
+   "sha1": "71121d7465af499c51316ac043eb9c868baf4c19",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/3927.xls?rnd=805142",
+   "size": 32256,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/3977.xls",
+   "sha1": "c233d6756dfef41756a4e1f6a1393e6ea45ee513",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/ptkrussa/3977.xls?rnd=95496",
+   "size": 32256,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spour/6803%206805.xls",
+   "sha1": "72b79357fd99f197666c6bd02b18cdeb42ea6880",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spour/6803%206805.xls?rnd=608945",
+   "size": 45056,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spour/6801%206802.xls",
+   "sha1": "ce7230a4f1e7fef3e94ae0428655f6ac5e647364",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spour/6801%206802.xls?rnd=145107",
+   "size": 44032,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spour/6804.xls",
+   "sha1": "203b89ae522faf776f9491ef77dbca1a7cb58804",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spour/6804.xls?rnd=753549",
+   "size": 40960,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spour/5803.xls",
+   "sha1": "ac3376ca9f61e3382d02e0dc30d34315fa9dbf12",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spour/5803.xls?rnd=374814",
+   "size": 41984,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spour/4801%204802.xls",
+   "sha1": "0b48b123ddda55eb43b4c1d819de110f3f620d2a",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spour/4801%204802.xls?rnd=664530",
+   "size": 45056,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spour/5801%205802.xls",
+   "sha1": "0bc0fcbf57802e2995f9c910edaefe0b453c460f",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spour/5801%205802.xls?rnd=127787",
+   "size": 45056,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spour/4803%204804.xls",
+   "sha1": "71340c9e3e9a6e3b07356aa1906b7766dd308e78",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spour/4803%204804.xls?rnd=828762",
+   "size": 46592,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/6861%206971%206972%206973.xls",
+   "sha1": "5ce52aaa8158a554fd1521e4a48fa40a40590352",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/6861%206971%206972%206973.xls?rnd=344970",
+   "size": 104448,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/5861%205862.xls",
+   "sha1": "8b3849db7be2ec6863add5d6ca12af17d22b55e0",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/5861%205862.xls?rnd=159486",
+   "size": 76800,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/5861zo.xls",
+   "sha1": "dff5ffea21e1a370788bf0e5afd499d6e30e8225",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/5861zo.xls?rnd=867510",
+   "size": 67072,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/5971%205972%205973%205974.xls",
+   "sha1": "90369c56bbf9a22a493ecf3c5ec268bb00f65b8b",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/5971%205972%205973%205974.xls?rnd=333348",
+   "size": 110080,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spoibhi/6831.xls",
+   "sha1": "19db6f1044e5e971d27af2fe06940c51756e26db",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spoibhi/6831.xls?rnd=519078",
+   "size": 39424,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/4861%204862%204971%204972%204973%204974.xls",
+   "sha1": "4c63bedd7fd9234bf0c434661973beea02366f56",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/4861%204862%204971%204972%204973%204974.xls?rnd=364176",
+   "size": 112128,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/3861%203972%203973.xls",
+   "sha1": "12f32196800e7c4df372e5b07c16f2009aec2ced",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/3861%203972%203973.xls?rnd=509370",
+   "size": 85504,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2421469",
+   "sha1": "3f57527884520d5b86c899e4b57dbbd27109463d",
+   "url": "https://portal.novsu.ru/file/2421469",
+   "size": 21654,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spoibhi/5831.xls",
+   "sha1": "bc14fae894a26e57a29534df437b4998aef095c1",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spoibhi/5831.xls?rnd=549752",
+   "size": 36864,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2426650",
+   "sha1": "b11edb32d653e6096632ecdb6728fbb284c67ebb",
+   "url": "https://portal.novsu.ru/file/2426650",
+   "size": 22124,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2428438",
+   "sha1": "cab60ded4b490dba7feb72b3caaef78f3cecb785",
+   "url": "https://portal.novsu.ru/file/2428438",
+   "size": 20471,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2424032",
+   "sha1": "ff6422c757630c79197d8b65f2b2a24fc82d7735",
+   "url": "https://portal.novsu.ru/file/2424032",
+   "size": 21294,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/3971zo.xls",
+   "sha1": "813bc39d5a4232de4d5074fd0030f7579bc3e969",
+   "url": "https://portal.novsu.ru/npe/files/_timetable/spoinpo/3971zo.xls?rnd=910133",
+   "size": 82432,
+   "contentType": "application/vnd.ms-excel",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2428867",
+   "sha1": "6e6396e8d5cbfa81f9d0771796b769278cae6039",
+   "url": "https://portal.novsu.ru/file/2428867",
+   "size": 21245,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2429697",
+   "sha1": "ae80a5156dbe4c58e6bed9f1c70c20cbd916abf8",
+   "url": "https://portal.novsu.ru/file/2429697",
+   "size": 20708,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2430599",
+   "sha1": "1724e72f93dedd3d6254bf3b03b48a275d0258a9",
+   "url": "https://portal.novsu.ru/file/2430599",
+   "size": 22604,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2430131",
+   "sha1": "cf2203e5003fe2883c88e61deff855e8ae00e599",
+   "url": "https://portal.novsu.ru/file/2430131",
+   "size": 21950,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2431079",
+   "sha1": "25241d10dcf5ec3e2e10ef16e0179e0abe772bfd",
+   "url": "https://portal.novsu.ru/file/2431079",
+   "size": 22198,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2425407",
+   "sha1": "717c055342b0a56940dcb893a116530ce2b77eb9",
+   "url": "https://portal.novsu.ru/file/2425407",
+   "size": 22960,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2431715",
+   "sha1": "deeaf3365a1d436ab308b5a2fc46ad73d9b14f5c",
+   "url": "https://portal.novsu.ru/file/2431715",
+   "size": 22588,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2432735",
+   "sha1": "3f78b84be497ce46f1200c50096dac64be50bd75",
+   "url": "https://portal.novsu.ru/file/2432735",
+   "size": 24417,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2432039",
+   "sha1": "d4309c6a5ca850e85ecbb2df55784822f43ed7db",
+   "url": "https://portal.novsu.ru/file/2432039",
+   "size": 25245,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2431714",
+   "sha1": "ef51a787a6eba95ae5ea671d8c69e0d8167c11a8",
+   "url": "https://portal.novsu.ru/file/2431714",
+   "size": 22588,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2434564",
+   "sha1": "68719fd1b9f2d7a93824a441e57562387da323f2",
+   "url": "https://portal.novsu.ru/file/2434564",
+   "size": 24240,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2435454",
+   "sha1": "3504adf1db7bff4c6267513a97202988233dd4c6",
+   "url": "https://portal.novsu.ru/file/2435454",
+   "size": 22344,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2436053",
+   "sha1": "c2766eb970c9241655c8886522509a2b0f106fec",
+   "url": "https://portal.novsu.ru/file/2436053",
+   "size": 21844,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2437265",
+   "sha1": "901663d8c15938bc01ec84bd51538246f320ccee",
+   "url": "https://portal.novsu.ru/file/2437265",
+   "size": 21422,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2434350",
+   "sha1": "2eb84d10b429b32f86c66e9dc1bb99bced0a9d09",
+   "url": "https://portal.novsu.ru/file/2434350",
+   "size": 24240,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2439188",
+   "sha1": "71f7a3d3cf81d410097550659d1dc046ac45b43d",
+   "url": "https://portal.novsu.ru/file/2439188",
+   "size": 22024,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2434569",
+   "sha1": "5fd03b93e32bf7c402c198988f3445aa0af76c0c",
+   "url": "https://portal.novsu.ru/file/2434569",
+   "size": 23150,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2439908",
+   "sha1": "b7accbabcc67c0361865c531772c4d55cdc94e22",
+   "url": "https://portal.novsu.ru/file/2439908",
+   "size": 20690,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2440026",
+   "sha1": "d7319f858458a2973ccfa4820762d1054637ff92",
+   "url": "https://portal.novsu.ru/file/2440026",
+   "size": 20910,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2440479",
+   "sha1": "f15ed7d25cceed98c096332af2cbce8a5d518438",
+   "url": "https://portal.novsu.ru/file/2440479",
+   "size": 21632,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2443104",
+   "sha1": "fa5f825a0cf3dc49dab6166a121292ab6dc2ec62",
+   "url": "https://portal.novsu.ru/file/2443104",
+   "size": 22881,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2444969",
+   "sha1": "74b17dbb5f5d1c3d903075f04bb8992e34e7f00d",
+   "url": "https://portal.novsu.ru/file/2444969",
+   "size": 23623,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2494288",
+   "sha1": "ac1458305ab40723f948e09521d0f1aff2523c1e",
+   "url": "https://portal.novsu.ru/file/2494288",
+   "size": 22560,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2495251",
+   "sha1": "88c9a98268980a0cc7aca359b13698d823dc5d79",
+   "url": "https://portal.novsu.ru/file/2495251",
+   "size": 22413,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2497195",
+   "sha1": "5eef5fe72544616c9bbfba8ef96e3e184361535d",
+   "url": "https://portal.novsu.ru/file/2497195",
+   "size": 22622,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2504301",
+   "sha1": "e0fc3daeab7f87e2d6187e2b888c7c839403f4cc",
+   "url": "https://portal.novsu.ru/file/2504301",
+   "size": 22522,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2504428",
+   "sha1": "88c1833090685c8d48b6a7ac29f9fdb50c851fa4",
+   "url": "https://portal.novsu.ru/file/2504428",
+   "size": 21787,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2504451",
+   "sha1": "627907309fcba3a340d49975ada89e24a941358f",
+   "url": "https://portal.novsu.ru/file/2504451",
+   "size": 22057,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2494467",
+   "sha1": "8c6dd77318d98f7b817c333901b692fd85f008d2",
+   "url": "https://portal.novsu.ru/file/2494467",
+   "size": 22437,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2505957",
+   "sha1": "2d94acfde70b1809f476f7a331af8cde657a7ba4",
+   "url": "https://portal.novsu.ru/file/2505957",
+   "size": 22289,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2506774",
+   "sha1": "bd869f4ea56ffd598e1f3f758a89882b89ea94c3",
+   "url": "https://portal.novsu.ru/file/2506774",
+   "size": 21470,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2507370",
+   "sha1": "23360178adb0a20ce93cf985a00c3be3ce9fb767",
+   "url": "https://portal.novsu.ru/file/2507370",
+   "size": 21794,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2509018",
+   "sha1": "be54f474cf99ba5d73276c780be02092feac2ede",
+   "url": "https://portal.novsu.ru/file/2509018",
+   "size": 22735,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2471615",
+   "sha1": "47d18d096cd5d830dedd8bfb56fcbcbb4f968702",
+   "url": "https://portal.novsu.ru/file/2471615",
+   "size": 23492,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2467910",
+   "sha1": "b7def52ba84e399b75c6dbba147e3e6f74e6dc9a",
+   "url": "https://portal.novsu.ru/file/2467910",
+   "size": 21581,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2468817",
+   "sha1": "3e1302a9334b6f58aabffd2a77d5761dd0aa41bf",
+   "url": "https://portal.novsu.ru/file/2468817",
+   "size": 22299,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2469633",
+   "sha1": "d88ec2cd6ccf66b706116a2dbaadb0267199d24d",
+   "url": "https://portal.novsu.ru/file/2469633",
+   "size": 22086,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2472714",
+   "sha1": "a6023aa56acacfe57ab3dca32417ff4257896000",
+   "url": "https://portal.novsu.ru/file/2472714",
+   "size": 22829,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2474452",
+   "sha1": "b5e901356ce2b682ebd72ee6c7aeb90bc433088c",
+   "url": "https://portal.novsu.ru/file/2474452",
+   "size": 22142,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2478428",
+   "sha1": "0c4104b094898d527a0093988cd2708b8bb63466",
+   "url": "https://portal.novsu.ru/file/2478428",
+   "size": 21718,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2480734",
+   "sha1": "15dee0aaf3be2ee541b015c360d17f19b1c837bf",
+   "url": "https://portal.novsu.ru/file/2480734",
+   "size": 22001,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2482468",
+   "sha1": "8190ee4f507745881521e9f58334537328d63306",
+   "url": "https://portal.novsu.ru/file/2482468",
+   "size": 22070,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2483559",
+   "sha1": "000cb71dbf54fb8da4ccf00da18de4065f9fe366",
+   "url": "https://portal.novsu.ru/file/2483559",
+   "size": 23628,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2484486",
+   "sha1": "0d540f9a61c3f13adac132c7bbda7fa16d228a88",
+   "url": "https://portal.novsu.ru/file/2484486",
+   "size": 22802,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2487151",
+   "sha1": "d72cd480993e3988d57b63359361e6ace44348ab",
+   "url": "https://portal.novsu.ru/file/2487151",
+   "size": 22791,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2488416",
+   "sha1": "536c3540cfa6a53e6470a8213d5c8b0c7c9eb9ce",
+   "url": "https://portal.novsu.ru/file/2488416",
+   "size": 22956,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2483969",
+   "sha1": "1ac5491de2e200bdc3716e69f2d4a0c01aa854d1",
+   "url": "https://portal.novsu.ru/file/2483969",
+   "size": 23696,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2488499",
+   "sha1": "eeea317a5704146a0f4a35e8f5c37656abaf7d50",
+   "url": "https://portal.novsu.ru/file/2488499",
+   "size": 22984,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2489222",
+   "sha1": "7c9e520172f216a72ad8267ed0dfd38935920f4f",
+   "url": "https://portal.novsu.ru/file/2489222",
+   "size": 22984,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2484746",
+   "sha1": "13f168106be75bf4455b1491a50f64de5c9ea7ef",
+   "url": "https://portal.novsu.ru/file/2484746",
+   "size": 22829,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2491449",
+   "sha1": "be671657b410f50963a8948b3d238634360bc3a2",
+   "url": "https://portal.novsu.ru/file/2491449",
+   "size": 22863,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2491898",
+   "sha1": "7a414a757bf86f8b7a704f7b60a806bf211ed5d7",
+   "url": "https://portal.novsu.ru/file/2491898",
+   "size": 22369,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2447480",
+   "sha1": "ebd878e49b3adff3b62a48b0458b90e91ea62a55",
+   "url": "https://portal.novsu.ru/file/2447480",
+   "size": 24060,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2490121",
+   "sha1": "815fa9da79236a847fb17015d190f5b4d9a6f22a",
+   "url": "https://portal.novsu.ru/file/2490121",
+   "size": 22649,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2448425",
+   "sha1": "0bbc4181aeafce13202171977eb3c67f67e4bdbb",
+   "url": "https://portal.novsu.ru/file/2448425",
+   "size": 21246,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2450249",
+   "sha1": "f65a8c66e6e435fbd109f4ab62f091efb1fd6c46",
+   "url": "https://portal.novsu.ru/file/2450249",
+   "size": 22635,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2446244",
+   "sha1": "2b507d1db1194f798363215d86971921ca92e847",
+   "url": "https://portal.novsu.ru/file/2446244",
+   "size": 23827,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2450666",
+   "sha1": "8d80ef6c1727328bcf7b5a412d1bab6f7b345de7",
+   "url": "https://portal.novsu.ru/file/2450666",
+   "size": 23762,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2451423",
+   "sha1": "457d89626f266e7f3ad9a9e17fbb03aca18dcb25",
+   "url": "https://portal.novsu.ru/file/2451423",
+   "size": 23590,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2449727",
+   "sha1": "c6bdbfe3085ac6436088cbf3dd53e10f56d065e4",
+   "url": "https://portal.novsu.ru/file/2449727",
+   "size": 22752,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2455929",
+   "sha1": "0fb29c26b3f9135ae7991019f3d714e8aac26c15",
+   "url": "https://portal.novsu.ru/file/2455929",
+   "size": 22982,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2457080",
+   "sha1": "6e8cd7d0115743292e6cd8f6fefd0ece910a5b77",
+   "url": "https://portal.novsu.ru/file/2457080",
+   "size": 22492,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2455850",
+   "sha1": "6f06713c78c55359b786fede83bc460de684fef8",
+   "url": "https://portal.novsu.ru/file/2455850",
+   "size": 23147,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2459252",
+   "sha1": "49aad29ae4f33d45559cbd2bcb006e2c5a775d35",
+   "url": "https://portal.novsu.ru/file/2459252",
+   "size": 22693,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2460229",
+   "sha1": "e27969e4ca2746cd5de182d55cb318ed46efab60",
+   "url": "https://portal.novsu.ru/file/2460229",
+   "size": 24467,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2458038",
+   "sha1": "dc1502cb533f383ef055bc0567002bdc6c2a529c",
+   "url": "https://portal.novsu.ru/file/2458038",
+   "size": 22670,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2460857",
+   "sha1": "e82f2d5a84ba1e7ef29fa1c1207414a3e9458e89",
+   "url": "https://portal.novsu.ru/file/2460857",
+   "size": 22163,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2458795",
+   "sha1": "97f8049aa491d138acd796b3eea5a4b1888986da",
+   "url": "https://portal.novsu.ru/file/2458795",
+   "size": 23100,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2462285",
+   "sha1": "2f871fffe44f7cfb841d441c907a9283e203d53c",
+   "url": "https://portal.novsu.ru/file/2462285",
+   "size": 21979,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2460166",
+   "sha1": "ce566a0b1a6e4699611e1c16b32e85ec92901e6c",
+   "url": "https://portal.novsu.ru/file/2460166",
+   "size": 25759,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2463888",
+   "sha1": "8c4c693571c0bf331dfd20b9eb4ac62ae1f05ca2",
+   "url": "https://portal.novsu.ru/file/2463888",
+   "size": 22263,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2462673",
+   "sha1": "e0ecd3fa8efd1643bf1a6923b609691014298c74",
+   "url": "https://portal.novsu.ru/file/2462673",
+   "size": 23613,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2462723",
+   "sha1": "8aef18f82c68e466482e9e15b3cce1cdf34ec299",
+   "url": "https://portal.novsu.ru/file/2462723",
+   "size": 21092,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2465191",
+   "sha1": "36c3272eaf7a230dc881c26bd7ab8e7f625ae48a",
+   "url": "https://portal.novsu.ru/file/2465191",
+   "size": 21894,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2463887",
+   "sha1": "8688dcc0fb089327d8d9a6063bb2f290b90c5e84",
+   "url": "https://portal.novsu.ru/file/2463887",
+   "size": 21043,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/1681751",
+   "sha1": "c4698a3649892e8baf6c94d6105324560c9f5cb7",
+   "url": "https://portal.novsu.ru/file/1681751",
+   "size": 22945,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/1681907",
+   "sha1": "ba99bdb153deb1a7678aaa10a3fc637cf4bbfc55",
+   "url": "https://portal.novsu.ru/file/1681907",
+   "size": 25926,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2467002",
+   "sha1": "1dfa5178c80653cda32ca17b2a98327b1631cb13",
+   "url": "https://portal.novsu.ru/file/2467002",
+   "size": 22921,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/2465897",
+   "sha1": "9760b2efd203de32436becc4654f7cc266acd322",
+   "url": "https://portal.novsu.ru/file/2465897",
+   "size": 22296,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/1682804",
+   "sha1": "8fca17f10a1284f9ef4ecdab1de945234e9e859e",
+   "url": "https://portal.novsu.ru/file/1682804",
+   "size": 23505,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/1683011",
+   "sha1": "5dc58f04fc25373111adbd85a6a7def3926c8499",
+   "url": "https://portal.novsu.ru/file/1683011",
+   "size": 20943,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/1683260",
+   "sha1": "a6a99e3c21f51b8c812d53c75e0f1202bed85b81",
+   "url": "https://portal.novsu.ru/file/1683260",
+   "size": 21861,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/1682064",
+   "sha1": "e5e0d8afa49a69ddc40f4e172b16e2dd0afffc9c",
+   "url": "https://portal.novsu.ru/file/1682064",
+   "size": 20931,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/1682199",
+   "sha1": "2707402a29554addde925be4ee9a697418a96f19",
+   "url": "https://portal.novsu.ru/file/1682199",
+   "size": 24037,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/1682738",
+   "sha1": "3a2f48bf7528f9af2c70f612466e5516ea8eec22",
+   "url": "https://portal.novsu.ru/file/1682738",
+   "size": 24090,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  },
+  {
+   "key": "https://portal.novsu.ru/file/1683261",
+   "sha1": "4954e9ead703047017a7f1a522fc2215308d94c3",
+   "url": "https://portal.novsu.ru/file/1683261",
+   "size": 20445,
+   "contentType": "application/octet-stream",
+   "kind": "binary"
+  }
+ ]
+}

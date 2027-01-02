@@ -1,0 +1,1422 @@
+<!DOCTYPE html>
+<html> 
+<head> 
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<link rel="icon" href="//portal.novsu.ru/favicon.ico" type="image/x-icon" />
+<link rel="shortcut icon" href="//portal.novsu.ru/favicon.ico" type="image/x-icon" />
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1" />
+
+<script src="//portal.novsu.ru/npe/design/themes/novsu2013/scripts/jquery-1.8.3.min.js"></script>
+<script src="//portal.novsu.ru/npe/design/themes/novsu2013/scripts/jquery.form.js"></script>
+<script src="//portal.novsu.ru/npe/design/themes/novsu2013/scripts/fancybox/jquery.fancybox-1.3.4.js"></script><script src="//portal.novsu.ru/npe/design/themes/novsu2013/scripts/jquery-ui-1.8.17.custom.min.js"></script>
+
+<script src="//portal.novsu.ru/npe/engine/ajax.js?nocache=20130220"></script>
+
+<link rel="stylesheet" type="text/css" href="//portal.novsu.ru/npe/design/themes/novsu2013/styles.css?nocache=20130220">
+<link rel="stylesheet" type="text/css" href="//portal.novsu.ru/npe/design/themes/novsu2013/scripts/css/ui-lightness/jquery-ui-1.8.17.custom.css">
+<link rel="stylesheet" type="text/css" href="//portal.novsu.ru/npe/design/themes/novsu2013/scripts/fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="//portal.novsu.ru/npe/portlets/NovsuTimetablePortlet/styles.css"><link rel="stylesheet" type="text/css" href="//portal.novsu.ru/npe/design/skins/novsu2013-content/styles.css"><link rel="stylesheet" type="text/css" href="//portal.novsu.ru/npe/design/skins/novsu2013-second/styles.css"><link rel="stylesheet" type="text/css" href="//portal.novsu.ru/npe/design/skins/npe/styles.css">		<title>Среднее профессиональное образование</title>
+		<script>
+	$(document).ready(function() {
+		$("a.zoom").fancybox({
+			type: 'image',
+			autoScale: true,
+			autoDimensions: true,
+			onComplete: function() {
+				$.fancybox.center();
+				}
+			});
+    });
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(81137029, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true
+   });
+</script>
+
+<!-- /Yandex.Metrika counter -->
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BBL49QXZF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5BBL49QXZF');
+</script>
+
+</head>
+
+
+
+<body>
+<noscript><div><img src="https://mc.yandex.ru/watch/81137029" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<style>
+body { font-size: 100%; }
+</style>
+
+<div class="novsu"> 
+
+
+	<div id="hotlinks_bg">
+		<div id="hotlinks">
+					<div id='hotlinks_today'>
+					<a href="http://www.novgorod.ru/weather/" title="2026-12-02, 22:32:05" target="_blank">Сегодня 02&nbsp;декабря&nbsp;2026 года / 0 <sup>o</sup>C, 
+    	766 мм. </a>
+	
+    	
+    						</div>
+					<div class='header__top-list-item'>Студентам<div class='header__sub-list'>
+					<a href='//portal.novsu.ru/univer/timetable/ochn/'>Расписание занятий</a>
+					<a href='//portal.novsu.ru/dept/1114/'>Библиотека</a>
+					<a href='//portal.novsu.ru/studentlife'>Студенческая жизнь</a>
+					<a href='//portal.novsu.ru/org/sportclub/'>Спорт</a>
+					<a href='//portal.novsu.ru/hidden/psychological'>Психологическая помощь</a>
+					<a href='//portal.novsu.ru/study/newUniversity/'>Проектная деятельность</a>
+					<a href='//portal.novsu.ru/ovz'>Для лиц с ОВЗ</a>
+					</div>
+					</div>
+					<div class='header__top-list-item'>Преподавателям и сотрудникам<div class='header__sub-list'>
+					<a href='//portal.novsu.ru/univer/phonebook/'>Телефонный справочник</a>
+					<a href='//portal.novsu.ru/doc/official/i.3321/?id=789024'>Переход на новые ФГОС</a>
+					<a href='//portal.novsu.ru/itservices/'>Каталог ИТ-услуг</a>
+					<!--<a href='//portal.novsu.ru/office365/'>MS Office 365</a>-->
+					<a href='//portal.novsu.ru/org/profcom/'>Профком</a>
+					<a href='//portal.novsu.ru/effective_contract/'>Эффективный контракт</a>
+					</div>
+					</div>
+					<div class='header__top-list-item'>Выпускникам и партнёрам<div class='header__sub-list'>
+					<a href='//portal.novsu.ru/doc/official/'>Официальные документы</a>
+					<a href='//portal.novsu.ru/faq/'>Часто задаваемые вопросы</a>
+					<a href='//portal.novsu.ru/study/qualify/courses/'>Дополнительные курсы</a>
+					<a href='//portal.novsu.ru/questions/?c=14&t=0'>Бесплатная юридическая консультация</a>
+					</div>
+					</div>
+					<div id='hotlinks_language'>
+					<a href='//portal.novsu.ru/english/'>English</a>
+					<a href='//portal.novsu.ru/deutsch/'>Deutsch</a>
+					</div>
+					<div id='hotlinks_fontsize'>
+					<a href='//portal.novsu.ru/displaysettings/' class='letter' id='letter1' title='Версия для слабовидящих'>А</a>
+					<a href='//portal.novsu.ru/displaysettings/' class='letter' id='letter2' title='Версия для слабовидящих'>А</a>
+					<a href='//portal.novsu.ru/displaysettings/' class='letter' title='Версия для слабовидящих'>А</a>
+					</div>
+		</div>
+	</div>
+
+	
+
+
+	
+
+	<div id="header" class="noteaser">
+
+
+		<div id="header_left">
+			<a href="//portal.novsu.ru/" id="link_logo"></a><br />
+		<!--	<a href="//portal.novsu.ru/" id="link_logotext"></a>-->
+		</div>
+
+		<div id="header_right">
+<a class="action_link" id="novsu_login_link" href="#">войти под своим логином</a> или <a href="//portal.novsu.ru/support/portal/" class="register" id="registerLink">зарегистрироваться.</a>
+
+<div id="login_form" style="display:none;">
+	<div>
+
+<div class="login_title"><a href="#" id="login_close">X</a>
+Войти под своим логином
+</div>
+
+<form id="loginForm" action="//portal.novsu.ru/s.login/" method="post">
+<input type="hidden" name="redirect" id="login_redirect" value="" />
+<input type="hidden" name="json" value="1" />
+<table cellspacing="0" cellpadding="3px" width="100%" border="0" id="loginTable">
+<tr><td style="text-align:right;padding-right:14px;"><label for="uid">Логин:</label></td><td><input type="text" name="uid" /></td></tr>
+<tr><td style="text-align:right;padding-right:14px;"><label for="password">Пароль:</label></td><td><input type="password" name="password" /></td></tr>
+<tr><td colspan="2">
+		<table border="0" cellspacing="3" cellpadding="0">
+			<tr>
+				<td><input type="checkbox" name="remember" id="npe_remember" /></td>
+				<td><label for="npe_remember">Запомнить меня</label></td>
+			</tr>
+		</table>
+</td></tr>
+</table>
+
+<div class="login_button_div">
+	<div id="login_error_message"> фвывыв1</div>
+	<input type="submit" value="Войти" disabled="disabled"  id="loginSubmitButton" />
+	<span id="login_loading"></span>
+</div>
+
+</form>
+
+	</div>
+</div>
+
+<script type="text/javascript">
+$('#login_close').click(function() {
+	document.body.style.overflow = '';
+	$('#login_form').hide();
+	return false;
+	});
+
+$('#login_form').click(function() {
+	$('#login_close').click();
+	});
+
+$('#login_form>div').click(function(event) {
+	if (event.stopPropagation) event.stopPropagation(); else event.cancelBubble = true;
+	});
+
+$(window).keyup(function(event) {
+	if ($('#login_form').css('display')=='block') {
+		if (event.which==27) $('#login_close').click();
+		}
+	});
+
+function NpeLoginRedirect(data) {
+	console.log(data);
+	if (data.status=='redirect') document.location = data.redirect_uri.substring(0, data.redirect_uri.indexOf("#"));
+	if (data.status=='error') {
+
+		$(document).RemoveAjaxProgress();
+		$('#loginSubmitButton').attr('disabled',false);
+
+		var message='Неизвестная ошибка входа в систему';
+		if (data.errno==1) message="Логин или пароль введен неверно.";
+		$('#login_error_message').html(message).show();
+		}
+	}
+
+
+$('#loginForm').ajaxForm({
+	url: '//portal.novsu.ru/s.login/',
+    dataType:  'json', 
+    success:   NpeLoginRedirect,
+	beforeSubmit: function() {
+
+		$(document).RemoveAjaxProgress();
+		$('#login_loading').AppendAjaxProgress();
+		$('#loginSubmitButton').attr('disabled',true);
+		$('#login_error_message').hide();
+
+		window.dots = 3;
+		(function() {
+				if(window.dots < 5) {
+				$("#loginDots").append(".");
+				}
+			else {
+				$("#loginDots").html(".");
+				window.dots = 0;
+				}
+			window.dots++;
+
+			setTimeout(arguments.callee, 1000);
+			})();
+
+		}
+    });
+
+$('#novsu_login_link').click(function() {
+	$('#login_form').show().height($(window).height());
+	if (window.matchMedia('(max-width: 750px)').matches) {
+        $('#login_form>div').css({
+
+		position: 'relative',
+		width: '100%',
+		padding: '20px 35px 35px 0',
+		
+		});
+		$('.login_title').css({
+		
+		padding: '15px',
+		
+		});
+		$('#loginTable').css({
+		
+		padding: '0 35px 0 0 ',
+		
+		});
+    } else {
+       $('#login_form>div').css({
+		left: Math.round(($(window).width()-$('#login_form>div').width())/2)+'px',
+		position: 'absolute',
+		top: Math.round((window.innerHeight-$('#login_form>div').height())/2)+'px'
+		});
+    }
+	
+	
+	return false;
+	});
+
+$('#loginSubmitButton').attr('disabled',false);
+
+var redirectUrl = document.location.href;
+var p = redirectUrl.indexOf("/login");
+if (p>=0) redirectUrl = redirectUrl.substr(0, p);
+$('#login_redirect').val(redirectUrl);
+
+</script>
+
+<style>
+@media (max-width:1000px){
+    ##login_form div{
+        position: 'relative',
+		width: 100%;
+    }
+}
+</style>
+			<div id="login_social_block">
+				<div id="login_social_text">
+				
+				
+				</div>
+			</div>
+
+
+
+		<div class="form_div">
+			<form action="//portal.novsu.ru/search/" method="get">
+				<input type="text" x-webkit-speech autocomplete='off' id="search_field" name="text" value="" />
+				<input type="hidden" name="searchid" value="2539315"><!-- Яндекс поиск на сайте НовГУ -->
+				<input type="submit" value="Найти" />
+
+				<div id="novsu_search_containter" class="content" style="box-shadow: 0 10px 20px #ccc;display:none;position:absolute;border:1px solid #D8D6C6;background:white;padding:10px;z-index:2000;"></div>
+
+			</form>
+		
+		</div>
+
+		</div>
+
+		<a href="#" class="teaser_minimize"></a>
+		<div style="clear:both;"></div>
+
+
+	</div>
+
+	<div id="hmenu">
+
+		<ul>			<li><a href="//portal.novsu.ru/univer/official/">Официально</a>
+				<div class="hmenu_l2">
+					<div class="novsu_w3" style="margin-left:0;">
+							<ul>
+<li><a href="//portal.novsu.ru/sveden/">Сведения об образовательной организации</a></li>
+<li><a href="//portal.novsu.ru/dept/1106/">О НовГУ</a></li>
+<li><a href="//portal.novsu.ru/univer/struct/">Структура</a></li>
+<li><a href="//portal.novsu.ru/univer/phonebook/">Телефоны</a></li>
+<li><a href="//portal.novsu.ru/doc/official/">Документы</a></li>
+<li><a href="//portal.novsu.ru/brand/">Символика</a></li>
+<li><a href="//portal.novsu.ru/photos/">Фотобанк</a></li>
+<li><a href="//portal.novsu.ru/univer/press/">Пресса</a><ul>
+<li><a href="//portal.novsu.ru/press/novuniver/">Новгородский университет</a>, </li>
+<li><a href="//portal.novsu.ru/vestnik/">Вестник НовГУ</a>, </li>
+<li><a href="//portal.novsu.ru/univer/press/VisualTheology/">Визуальная теология</a>, </li>
+<li><a href="//portal.novsu.ru/univer/press/eiscrt/">Индустрии впечатлений</a>, </li>
+<li><a href="//portal.novsu.ru/univer/press/eNotes1/">Ученые записки</a>, </li>
+<li><a href="//portal.novsu.ru/univer/press/beneficium/">BENEFICIUM</a>, </li>
+<li><a href="//portal.novsu.ru/univer/press/caurus/">Caurus</a>, </li>
+<li><a href="//portal.novsu.ru/univer/press/verba/">Verba</a></li>
+<div style="clear:both;"></div>
+</ul>
+</li>
+<li><a href="//portal.novsu.ru/staffsearch/">Кадровый заказ</a></li>
+</ul>
+					</div>
+				</div>
+			</li>
+
+			<li><a href="//portal.novsu.ru/univer/struct/">Структура</a>
+<div class="hmenu_l2">
+					<div class="novsu_w3" style="margin-left:0;">
+						<ul>
+							<li><a href="//portal.novsu.ru/dept/1107">Институт гуманитарный</a></li>							<li><a href="//portal.novsu.ru/dept/35493709">Медицинский институт</a></li>							<li><a href="//portal.novsu.ru/dept/35493596">Педагогический институт</a></li>							<li><a href="//portal.novsu.ru/dept/35493642/">Политехнический институт</a></li>						</ul>
+					</div>
+					<div class="novsu_w3">
+						<ul>
+							<li><a href="//portal.novsu.ru/dept/35493741">Химико-технологический институт</a></li>
+							<li><a href="//portal.novsu.ru/dept/35493701">Институт экономики</a></li>							<li><a href="//portal.novsu.ru/dept/30231583">Юридический институт</a></li>						</ul>
+					</div>
+					<div style="clear:both"></div>
+					<div style="border-top:1px solid #b8b8b8;padding:10px 0 0 0;margin:10px 0 0 0;">
+						<div class="novsu_w3" style="margin-left:0;">
+							<ul>
+								<li><a href="//portal.novsu.ru/dept/35493734/">Медицинский колледж</a></li>
+								<li><a href="//portal.novsu.ru/dept/35493643/">Политехнический колледж</a></li>
+							</ul>
+						</div>
+						<div class="novsu_w3">
+							<ul>
+								<li><a href="//portal.novsu.ru/dept/strussa/">Старорусский политехнический колледж (филиал) НовГУ</a></li>
+							</ul>
+						</div>
+					</div>
+					<div style="clear:both"></div>
+					<div style="border-top:1px solid #b8b8b8;padding:10px 0 0 0;margin:10px 0 0 0;">
+						<div class="novsu_w3" style="margin-left:0;">
+							<ul>
+								<li><a href="//portal.novsu.ru/univer/struct/">Все подразделения</a></li>
+							</ul>
+						</div>
+
+					</div>
+
+
+</div>
+			</li>
+
+			<li><a href="//portal.novsu.ru/study/">Учеба</a>
+				<div class="hmenu_l2">
+					<div class="novsu_w3" style="margin-left:0;">
+							<ul>
+<li><a href="//portal.novsu.ru/univer/timetable/">Расписание</a><ul>
+<li><a href="//portal.novsu.ru/univer/timetable/timetable/">Расписание</a>, </li>
+<li><a href="//portal.novsu.ru/univer/timetable/ochn/">Очная форма обучения</a>, </li>
+<li><a href="//portal.novsu.ru/univer/timetable/zaochn/">Заочная форма обучения</a>, </li>
+<li><a href="//portal.novsu.ru/univer/timetable/session/">Сессия</a>, </li>
+<li><a href="//portal.novsu.ru/univer/timetable/spo/">Среднее профессиональное образование</a>, </li>
+<li><a href="//portal.novsu.ru/univer/timetable/virtualGroups/">Расписание виртуальных групп</a>, </li>
+<li><a href="//portal.novsu.ru/univer/timetable/aspirantura/">Аспирантура</a>, </li>
+<li><a href="//portal.novsu.ru/univer/timetable/ordinatura/">Ординатура</a></li>
+<div style="clear:both;"></div>
+</ul>
+</li>
+<li><a href="//portal.novsu.ru/study/umk1/">Учебные материалы</a><ul>
+<li><a href="//portal.novsu.ru/study/umk1/plans/">Учебные планы</a>, </li>
+<li><a href="//portal.novsu.ru/study/umk1/calendar/">Календарные учебные графики на учебный год</a>, </li>
+<li><a href="//portal.novsu.ru/study/umk1/menu/">УМК</a>, </li>
+<li><a href="//portal.novsu.ru/study/umk1/allunivsersity/">Общеуниверситетские дисциплины (модули)</a>, </li>
+<li><a href="//portal.novsu.ru/study/umk1/college/">Учебные материалы СПО</a></li>
+<div style="clear:both;"></div>
+</ul>
+</li>
+<li><a href="//portal.novsu.ru/dept/1114/">Библиотека</a></li>
+<li><a href="http://do.novsu.ru" target="_blank">Дистанционное обучение</a></li>
+<li><a href="//portal.novsu.ru/blog/">Блоги</a></li>
+<li><a href="//portal.novsu.ru/study/dpo/">Дополнительное образование</a></li>
+<li><a href="//portal.novsu.ru/study/newUniversity/">Проектная деятельность</a></li>
+<li><a href="//portal.novsu.ru/study/snoko/">Система независимой оценки качества образования (СНОКО)</a></li>
+<li><a href="//portal.novsu.ru/study/eios/">Электронная информационно-образовательная среда (ЭИОС)</a></li>
+<li><a href="//portal.novsu.ru/study/academicCouncils/">Академические советы</a></li>
+</ul>
+					</div>
+				</div>
+			</li>
+
+			<li><a href="//portal.novsu.ru/science/">Наука</a>
+<div class="hmenu_l2">
+
+						<ul>
+							<li><a href="//portal.novsu.ru/science/activity/">Научная деятельность</a></li>
+							<li><a href="//portal.novsu.ru/science/announce/">Конкурсы</a></li>
+							<li><a href="//portal.novsu.ru/science/activity/i.2456/?id=1133014">Конференции на базе НовГУ</a></li>			
+						</ul></div>
+			</li>
+
+			<li><a href="//portal.novsu.ru/international/">Международная деятельность</a>
+				<div class="hmenu_l2">
+					<div class="novsu_w3" style="margin-left:0;">
+							<ul>
+<li><a href="//portal.novsu.ru/international/activity/">Международная деятельность в НовГУ</a></li>
+<li><a href="//portal.novsu.ru/international/week2010/">Неделя международного сотрудничества</a></li>
+</ul>
+					</div>
+				</div>
+			</li>
+
+			<li><a href="//portal.novsu.ru/news/i.121596..2/?archive=0">Новости подразделений</a>
+			</li>
+
+<li style="float: right; margin-right: 0px;">
+		 <a href="https://novsu.ru" style="color: #eea200; " target=_blank>Новый сайт</a>
+		</li>
+</ul>
+
+<select name="mobilemenu" id="mobilemenu">
+<option>Перейти к разделу...<option>
+<option value="//portal.novsu.ru/univer/official/">Официально</option><option value="//portal.novsu.ru/sveden/">- Сведения об образовательной организации</option><option value="//portal.novsu.ru/dept/1106/">- О НовГУ</option><option value="//portal.novsu.ru/univer/struct/">- Структура</option><option value="//portal.novsu.ru/univer/phonebook/">- Телефоны</option><option value="//portal.novsu.ru/doc/official/">- Документы</option><option value="//portal.novsu.ru/brand/">- Символика</option><option value="//portal.novsu.ru/photos/">- Фотобанк</option><option value="//portal.novsu.ru/univer/press/">- Пресса</option><option value="//portal.novsu.ru/press/novuniver/">-- Новгородский университет</option><option value="//portal.novsu.ru/vestnik/">-- Вестник НовГУ</option><option value="//portal.novsu.ru/univer/press/VisualTheology/">-- Визуальная теология</option><option value="//portal.novsu.ru/univer/press/eiscrt/">-- Индустрии впечатлений</option><option value="//portal.novsu.ru/univer/press/eNotes1/">-- Ученые записки</option><option value="//portal.novsu.ru/univer/press/beneficium/">-- BENEFICIUM</option><option value="//portal.novsu.ru/univer/press/caurus/">-- Caurus</option><option value="//portal.novsu.ru/univer/press/verba/">-- Verba</option><option value="//portal.novsu.ru/staffsearch/">- Кадровый заказ</option><option value="//portal.novsu.ru/univer/struct/">Структура</option><option value="//portal.novsu.ru/study/">Учеба</option><option value="//portal.novsu.ru/univer/timetable/">- Расписание</option><option value="//portal.novsu.ru/univer/timetable/timetable/">-- Расписание</option><option value="//portal.novsu.ru/univer/timetable/ochn/">-- Очная форма обучения</option><option value="//portal.novsu.ru/univer/timetable/zaochn/">-- Заочная форма обучения</option><option value="//portal.novsu.ru/univer/timetable/session/">-- Сессия</option><option value="//portal.novsu.ru/univer/timetable/spo/">-- Среднее профессиональное образование</option><option value="//portal.novsu.ru/univer/timetable/virtualGroups/">-- Расписание виртуальных групп</option><option value="//portal.novsu.ru/univer/timetable/aspirantura/">-- Аспирантура</option><option value="//portal.novsu.ru/univer/timetable/ordinatura/">-- Ординатура</option><option value="//portal.novsu.ru/study/umk1/">- Учебные материалы</option><option value="//portal.novsu.ru/study/umk1/plans/">-- Учебные планы</option><option value="//portal.novsu.ru/study/umk1/calendar/">-- Календарные учебные графики на учебный год</option><option value="//portal.novsu.ru/study/umk1/menu/">-- УМК</option><option value="//portal.novsu.ru/study/umk1/allunivsersity/">-- Общеуниверситетские дисциплины (модули)</option><option value="//portal.novsu.ru/study/umk1/college/">-- Учебные материалы СПО</option><option value="//portal.novsu.ru/dept/1114/">- Библиотека</option><option value="http://do.novsu.ru">- Дистанционное обучение</option><option value="//portal.novsu.ru/blog/">- Блоги</option><option value="//portal.novsu.ru/study/dpo/">- Дополнительное образование</option><option value="//portal.novsu.ru/study/newUniversity/">- Проектная деятельность</option><option value="//portal.novsu.ru/study/snoko/">- Система независимой оценки качества образования (СНОКО)</option><option value="//portal.novsu.ru/study/eios/">- Электронная информационно-образовательная среда (ЭИОС)</option><option value="//portal.novsu.ru/study/academicCouncils/">- Академические советы</option><option value="//portal.novsu.ru/science/">Наука</option><option value="//portal.novsu.ru/international/">Международная деятельность</option><option value="//portal.novsu.ru/international/activity/">- Международная деятельность в НовГУ</option><option value="//portal.novsu.ru/international/week2010/">- Неделя международного сотрудничества</option><option value="//portal.novsu.ru/news/i.121596..2/?archive=0">Новости подразделений</option></select>
+
+<script>
+$('#mobilemenu').change(function() {
+	var url=$(this).val();
+	if (url!='') location.href=url;
+	});
+</script>
+		<div style="clear:both;"></div>
+	</div>
+
+	<script>
+
+	$('#hmenu>ul>li').mouseenter(function() {
+
+		var od=$(this).children('div');
+		var linko=$(this).children('a');
+		if (od.position().left+od.width()+10>$(window).width()) od.css('left',(linko.position().left+linko.width()-od.width())+'px');
+
+		$('.whiteline').remove();
+		linko.append('<div class="whiteline"></div>');
+		$('.whiteline').width(linko.width()+16);
+		});
+
+	$('#hmenu>ul>li').mouseleave(function() {
+		$('.whiteline').remove();
+		});
+
+	</script>
+
+	<script>
+
+	var suggest_loaded=false;
+
+	$('#search_field').click(function() {$(this).keyup();});
+
+	$('#search_field').focus(function() {
+
+		if (!suggest_loaded) {
+			suggest_loaded=true;
+			$.getScript("//portal.novsu.ru/npe/design/themes/novsu2013/search_suggest.js");
+			}
+		$(this).keyup();
+		});
+
+
+	
+	$('#search_field').blur(function() {
+		setTimeout(function() {
+			$('#novsu_search_containter').hide(300);
+			},300);
+		});
+
+
+	</script>
+
+	<!--END_OF_HEADER-->
+
+
+		<div id="breadcrumb">
+			<div class="printpage"><a href="#" onclick="window.print();return false;">Распечатать страницу</a></div>
+
+			<a href="/"><img src="/npe/design/themes/novsu2013/images/home.gif" style="width:11px;height:11px;border:0;margin:2px 0 0 0;" alt="На главную"></a>
+			<ul>
+				<li><a href="/study/">Учебный процесс</a></li>
+<li><a href="/univer/timetable/">Расписание</a></li>
+<li><a href="/univer/timetable/spo/">Среднее профессиональное образование</a></li>
+			</ul>
+			<div style="clear:both;"></div>
+
+		</div>
+	<div id="body">
+
+				<div class="row">
+						<div class="row_el npe_leftbigcolumn">
+							<div class="col">
+									<div class="col_element">
+					
+<div class="block3" id="npe_instance_125464_npe_content">
+	<div class="block3_bg1"></div>
+	<div class="block3_bg2"></div>
+	<div class="block3_bg3"></div>
+	<div class="block_3padding">
+
+	<h3>Календарь<div class="portlet_icons"></div></h3>
+
+<table class="viewtable" width="100%" >
+					<tr>
+    					<th>&nbsp;</th>
+    					<th>Верхние недели:</th>
+    					<th>&nbsp;</th>
+    					<th>Нижние недели:</th>
+						</tr>    
+						<tr><td>1</td><td >01.09.2026 - 05.09.2026</td><td>2</td><td >07.09.2026 - 12.09.2026</td></tr><tr><td>3</td><td >14.09.2026 - 19.09.2026</td><td>4</td><td >21.09.2026 - 26.09.2026</td></tr><tr><td>5</td><td >28.09.2026 - 03.10.2026</td><td>6</td><td >05.10.2026 - 10.10.2026</td></tr><tr><td>7</td><td >12.10.2026 - 17.10.2026</td><td>8</td><td >19.10.2026 - 24.10.2026</td></tr><tr><td>9</td><td >26.10.2026 - 31.10.2026</td><td>10</td><td >02.11.2026 - 07.11.2026</td></tr><tr><td>11</td><td >09.11.2026 - 14.11.2026</td><td>12</td><td >16.11.2026 - 21.11.2026</td></tr><tr><td>13</td><td >23.11.2026 - 28.11.2026</td><td>14</td><td >30.11.2026 - 05.12.2026</td></tr><tr><td>15</td><td >07.12.2026 - 12.12.2026</td><td>16</td><td >14.12.2026 - 19.12.2026</td></tr><tr><td>17</td><td >21.12.2026 - 26.12.2026</td><td>18</td><td style="background:silver">28.12.2026 - 31.12.2026</td></tr><tr></table>
+</div>
+</div>						</div>
+											<div class="col_element">
+					
+<div class="block3" id="npe_instance_1473214_npe_content">
+	<div class="block3_bg1"></div>
+	<div class="block3_bg2"></div>
+	<div class="block3_bg3"></div>
+	<div class="block_3padding">
+
+	<h3>Изменения в расписании<div class="portlet_icons"></div></h3>
+
+<a href="https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=1473210">Расписание колледжей</a> / <b>ГЭК</b><br>												<div class="npe_documents_portlet">
+					  							<table class="viewtablewhite" width="100%" style="margin-bottom:6px;">
+																				  									<tr>
+							  										<td valign="top">
+							  											<img border="0" src="https://portal.novsu.ru/npe/portlets/NovsuStudyMaterialsPortlet/img/dir.gif" style="width:16px;height:16px;float:left;" />
+<div style="margin-left:24px;"><a href="https://portal.novsu.ru/univer/timetable/spo/i.1473214//?id=1681607">Декабрь 2020</a></div>							  										</td>
+							  									</tr>
+							  																			    </table>
+
+												</div>
+
+<script>
+
+if ($('.npe_documents_portlet').height()<=300) {
+	$('.npe_documents_portlet').css('overflow-y','auto');
+	}
+
+</script>
+
+											   <!-- <div class="more">
+												    <a href="https://portal.novsu.ru/univer/timetable/spo/i.1473214/">подробно...</a>
+												</div>-->
+											
+</div>
+</div>						</div>
+											<div class="col_element">
+					
+<div class="block3" id="npe_instance_125881_npe_content">
+	<div class="block3_bg1"></div>
+	<div class="block3_bg2"></div>
+	<div class="block3_bg3"></div>
+	<div class="block_3padding">
+
+	<h3>Подсказка<div class="portlet_icons"></div></h3>
+
+
+
+<!--				<div class="novsu_block_title">Подсказка</div>-->
+				<div class="novsu_block_content">
+				<p>Политехнический колледж МПК НовГУ<br />Адрес: Б.Санкт-Петербургская, д. 46<br />Режим работы: 8.30-17.00<br /><strong>Редактор расписания:</strong><br />Храмченкова Мария Евгеньевна<br />Телефон: 97-42-14<br />e-mail: <a href="mailto:tehcol@novsu.ac.ru">tehcol@novsu.ac.ru</a></p>
+<p>Гуманитарно-экономический колледж МПК НовГУ<br />Адрес: Нехинская, 24<br />Режим работы: 8.30-17.00<br /><strong>Редактор расписания:</strong><br />Субботина Зоя Геннадьевна<br />Телефон: <span>64-70-56</span><br />e-mail: <a href="mailto:econcol@novsu.ac.ru">econcol@novsu.ac.ru</a></p>
+<p>Медицинский колледж МПК НовГУ<br />Адрес: Саши Устинова, 9<br />Режим работы: 8.30-17.00<br /><strong>Редактор расписания:</strong><br />Васильева Марина Николаевна<br /> Телефон: 97-42-81<br />e-mail: <a href="mailto:medcol@novsu.ac.ru">medcol@novsu.ac.ru</a></p>
+<p>Старорусский политехнический колледж (филиал) НовГУ<br />Адрес: г. Старая Русса, ул. Карла Маркса, 4<br /><strong>Редактор расписания:</strong> <br />Васильева Елена Николаевна<br /> Телефон: (81652) 5-76-24<br />e-mail: <a href="mailto:spk-f-novgu@rambler.ru">spk-f-novgu@rambler.ru</a></p>				</div>
+			
+
+													</table>
+						
+</div>
+</div>						</div>
+									</div>
+							</div>
+						<div class="row_el npe_centerbigcolumn">
+							<div class="col">
+									<div class="col_element">
+					
+<div class="block_content content" id="npe_instance_125460_npe_content">
+
+	<h1 style="margin-top:16px;">Политехнический колледж<div class="portlet_icons"></div></h1>
+
+	<div style="text-align:center;padding-bottom:3px;font-weight:bold">Расписание занятий на 2-й семестр. 2026-2027 уч.год. Возможны изменения!!!</div>
+<table border="0" class="viewtable">
+	<tr>
+	<th width="1%">1 курс</th>
+	<th width="1%">2 курс</th>
+	<th width="1%">3 курс</th>
+	<th width="1%">4 курс</th>
+	<th width="1%">5 курс</th>
+	<th width="1%">6 курс</th>
+	<th width="1%">Прочие группы</th>
+	</tr>
+	<tr>
+	<td valign="top">
+	<a href="/npe/files/_timetable/ptk/6781 6782.xls?rnd=245763" title="30.12.2026 11:49:28">6781</a>
+	<a href="/npe/files/_timetable/ptk/6781 6782.xls?rnd=584011" title="30.12.2026 11:49:28">6782</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/6791 6792.xls?rnd=118925" title="30.12.2026 11:49:49">6791</a>
+	<a href="/npe/files/_timetable/ptk/6791 6792.xls?rnd=296560" title="30.12.2026 11:49:49">6792</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/6901.xls?rnd=432778" title="30.12.2026 11:53:06">6901</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/6910.xls?rnd=972174" title="30.12.2026 11:50:36">6910</a>
+	<a href="/npe/files/_timetable/ptk/6911.xls?rnd=458961" title="30.12.2026 11:50:40">6911</a>
+	<a href="/npe/files/_timetable/ptk/6912.xls?rnd=24928" title="30.12.2026 11:50:44">6912</a>
+	<a href="/npe/files/_timetable/ptk/6913 6914.xls?rnd=60927" title="30.12.2026 11:51:07">6913</a>
+	<a href="/npe/files/_timetable/ptk/6913 6914.xls?rnd=386636" title="30.12.2026 11:51:07">6914</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/6921 6922.xls?rnd=946720" title="30.12.2026 11:54:16">6921</a>
+	<a href="/npe/files/_timetable/ptk/6921 6922.xls?rnd=923147" title="30.12.2026 11:54:16">6922</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/6931.xls?rnd=343059" title="30.12.2026 11:53:57">6931</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/6941 6942.xls?rnd=806490" title="30.12.2026 11:53:20">6941</a>
+	<a href="/npe/files/_timetable/ptk/6941 6942.xls?rnd=659730" title="30.12.2026 11:53:20">6942</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/6951 6952.xls?rnd=204829" title="30.12.2026 11:51:43">6951</a>
+	<a href="/npe/files/_timetable/ptk/6951 6952.xls?rnd=795486" title="30.12.2026 11:51:43">6952</a>
+	<a href="/npe/files/_timetable/ptk/6953.xls?rnd=419232" title="30.12.2026 11:51:47">6953</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/6961 6962.xls?rnd=669768" title="30.12.2026 11:50:01">6961</a>
+	<a href="/npe/files/_timetable/ptk/6961 6962.xls?rnd=388245" title="30.12.2026 11:50:01">6962</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/6981 6982.xls?rnd=260625" title="30.12.2026 11:53:44">6981</a>
+	<a href="/npe/files/_timetable/ptk/6981 6982.xls?rnd=789982" title="30.12.2026 11:53:44">6982</a>
+	<a href="/npe/files/_timetable/ptk/5981 6983.xls?rnd=819830" title="30.12.2026 11:53:40">6983</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/6991 6992.xls?rnd=117835" title="30.12.2026 11:52:48">6991</a>
+	<a href="/npe/files/_timetable/ptk/6991 6992.xls?rnd=714429" title="30.12.2026 11:52:48">6992</a>
+	<a href="/npe/files/_timetable/ptk/6993.xls?rnd=919974" title="30.12.2026 11:52:52">6993</a>
+	<a href="/npe/files/_timetable/ptk/6996 6997.xls?rnd=372292" title="30.12.2026 11:52:56">6996</a>
+	<a href="/npe/files/_timetable/ptk/6996 6997.xls?rnd=343622" title="30.12.2026 11:52:56">6997</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/ptk/5781 5782.xls?rnd=666348" title="30.12.2026 11:49:24">5781</a>
+	<a href="/npe/files/_timetable/ptk/5781 5782.xls?rnd=156928" title="30.12.2026 11:49:24">5782</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5791 5794.xls?rnd=58716" title="30.12.2026 11:49:41">5791</a>
+	<a href="/npe/files/_timetable/ptk/5793.xls?rnd=912111" title="30.12.2026 11:49:45">5793</a>
+	<a href="/npe/files/_timetable/ptk/5791 5794.xls?rnd=740939" title="30.12.2026 11:49:41">5794</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5901.xls?rnd=177641" title="30.12.2026 11:53:02">5901</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5911.xls?rnd=208670" title="30.12.2026 11:50:23">5911</a>
+	<a href="/npe/files/_timetable/ptk/5912.xls?rnd=173717" title="30.12.2026 11:50:27">5912</a>
+	<a href="/npe/files/_timetable/ptk/5913.xls?rnd=149814" title="30.12.2026 11:50:59">5913</a>
+	<a href="/npe/files/_timetable/ptk/5914.xls?rnd=667631" title="30.12.2026 11:51:03">5914</a>
+	<a href="/npe/files/_timetable/ptk/5915.xls?rnd=198644" title="30.12.2026 11:50:31">5915</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5921 5922.xls?rnd=210741" title="30.12.2026 11:54:12">5921</a>
+	<a href="/npe/files/_timetable/ptk/5921 5922.xls?rnd=54266" title="30.12.2026 11:54:12">5922</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5931 5932.xls?rnd=145363" title="30.12.2026 11:53:53">5931</a>
+	<a href="/npe/files/_timetable/ptk/5931 5932.xls?rnd=133887" title="30.12.2026 11:53:53">5932</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5941 5942.xls?rnd=397324" title="30.12.2026 11:53:16">5941</a>
+	<a href="/npe/files/_timetable/ptk/5941 5942.xls?rnd=951853" title="30.12.2026 11:53:16">5942</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5951 5952.xls?rnd=793616" title="30.12.2026 11:51:30">5951</a>
+	<a href="/npe/files/_timetable/ptk/5951 5952.xls?rnd=602153" title="30.12.2026 11:51:30">5952</a>
+	<a href="/npe/files/_timetable/ptk/5953.xls?rnd=747339" title="30.12.2026 11:51:39">5953</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5961 5962 4961 3961.xls?rnd=212848" title="30.12.2026 11:49:57">5961</a>
+	<a href="/npe/files/_timetable/ptk/5961 5962 4961 3961.xls?rnd=271920" title="30.12.2026 11:49:57">5962</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5981 6983.xls?rnd=135583" title="30.12.2026 11:53:40">5981</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5991.xls?rnd=473472" title="30.12.2026 11:52:26">5991</a>
+	<a href="/npe/files/_timetable/ptk/5992.xls?rnd=61902" title="30.12.2026 11:52:30">5992</a>
+	<a href="/npe/files/_timetable/ptk/5993.xls?rnd=955413" title="30.12.2026 11:52:36">5993</a>
+	<a href="/npe/files/_timetable/ptk/5994.xls?rnd=591307" title="30.12.2026 11:52:40">5994</a>
+	<a href="/npe/files/_timetable/ptk/5996.xls?rnd=776331" title="30.12.2026 11:52:45">5996</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/ptk/4781 4782.xls?rnd=875386" title="30.12.2026 11:49:17">4781</a>
+	<a href="/npe/files/_timetable/ptk/4781 4782.xls?rnd=963599" title="30.12.2026 11:49:17">4782</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/4791 4792.xls?rnd=119953" title="30.12.2026 11:49:37">4791</a>
+	<a href="/npe/files/_timetable/ptk/4791 4792.xls?rnd=541733" title="30.12.2026 11:49:37">4792</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/4911.xls?rnd=120526" title="30.12.2026 11:50:15">4911</a>
+	<a href="/npe/files/_timetable/ptk/4913.xls?rnd=178668" title="30.12.2026 11:50:54">4913</a>
+	<a href="/npe/files/_timetable/ptk/4914.xls?rnd=453844" title="30.12.2026 11:50:19">4914</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/4921 4922.xls?rnd=861465" title="30.12.2026 11:54:08">4921</a>
+	<a href="/npe/files/_timetable/ptk/4921 4922.xls?rnd=356309" title="30.12.2026 11:54:08">4922</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/4931.xls?rnd=662514" title="30.12.2026 11:53:49">4931</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/4941.xls?rnd=35181" title="30.12.2026 11:53:12">4941</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/4951 4952.xls?rnd=506122" title="30.12.2026 11:51:22">4951</a>
+	<a href="/npe/files/_timetable/ptk/4951 4952.xls?rnd=330144" title="30.12.2026 11:51:22">4952</a>
+	<a href="/npe/files/_timetable/ptk/4953.xls?rnd=233825" title="30.12.2026 11:51:26">4953</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5961 5962 4961 3961.xls?rnd=716862" title="30.12.2026 11:49:57">4961</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/4981 4982.xls?rnd=384409" title="30.12.2026 11:53:36">4981</a>
+	<a href="/npe/files/_timetable/ptk/4981 4982.xls?rnd=379188" title="30.12.2026 11:53:36">4982</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/4991.xls?rnd=850749" title="30.12.2026 11:52:03">4991</a>
+	<a href="/npe/files/_timetable/ptk/4992.xls?rnd=781733" title="30.12.2026 11:52:07">4992</a>
+	<a href="/npe/files/_timetable/ptk/4993.xls?rnd=331040" title="30.12.2026 11:52:13">4993</a>
+	<a href="/npe/files/_timetable/ptk/4994.xls?rnd=644365" title="30.12.2026 11:52:18">4994</a>
+	<a href="/npe/files/_timetable/ptk/4996 3992.xls?rnd=383885" title="30.12.2026 11:52:22">4996</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/ptk/3781 3782.xls?rnd=78378" title="30.12.2026 11:49:13">3781</a>
+	<a href="/npe/files/_timetable/ptk/3781 3782.xls?rnd=857212" title="30.12.2026 11:49:13">3782</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/3791 3792.xls?rnd=655805" title="30.12.2026 11:49:33">3791</a>
+	<a href="/npe/files/_timetable/ptk/3791 3792.xls?rnd=213961" title="30.12.2026 11:49:33">3792</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/3911.xls?rnd=330684" title="30.12.2026 11:50:06">3911</a>
+	<a href="/npe/files/_timetable/ptk/3913.xls?rnd=717706" title="30.12.2026 11:50:50">3913</a>
+	<a href="/npe/files/_timetable/ptk/3915.xls?rnd=169373" title="30.12.2026 11:50:11">3915</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/3921.xls?rnd=921991" title="30.12.2026 11:54:03">3921</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/3951 3952.xls?rnd=494037" title="30.12.2026 11:51:13">3951</a>
+	<a href="/npe/files/_timetable/ptk/3951 3952.xls?rnd=44759" title="30.12.2026 11:51:13">3952</a>
+	<a href="/npe/files/_timetable/ptk/3953 3954.xls?rnd=885589" title="30.12.2026 11:51:18">3953</a>
+	<a href="/npe/files/_timetable/ptk/3953 3954.xls?rnd=613989" title="30.12.2026 11:51:18">3954</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/5961 5962 4961 3961.xls?rnd=586491" title="30.12.2026 11:49:57">3961</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/3981 3982.xls?rnd=6115" title="30.12.2026 11:53:27">3981</a>
+	<a href="/npe/files/_timetable/ptk/3981 3982.xls?rnd=792657" title="30.12.2026 11:53:27">3982</a>
+	<a href="/npe/files/_timetable/ptk/3983.xls?rnd=40334" title="30.12.2026 11:53:31">3983</a>
+	<br>
+	<a href="/npe/files/_timetable/ptk/3991.xls?rnd=867579" title="30.12.2026 11:51:56">3991</a>
+	<a href="/npe/files/_timetable/ptk/4996 3992.xls?rnd=148965" title="30.12.2026 11:52:22">3992</a>
+	<a href="/npe/files/_timetable/ptk/3993.xls?rnd=702848" title="30.12.2026 11:52:00">3993</a>
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	</tr>
+</table>
+
+</div>						</div>
+											<div class="col_element">
+					
+<div class="block2" id="npe_instance_125462_npe_content">
+
+	<h2>Отделение СПО ИЭ<div class="portlet_icons"></div></h2>
+
+
+</div>						</div>
+											<div class="col_element">
+					
+<div class="block2" id="npe_instance_125461_npe_content">
+
+	<h2>Медицинский колледж<div class="portlet_icons"></div></h2>
+
+	<div style="text-align:center;padding-bottom:3px;font-weight:bold">Расписание занятий - Весенний семестр  2025 - 2026 уч. год.  Возможны изменения!</div>
+<table border="0" class="viewtable">
+	<tr>
+	<th width="1%">1 курс</th>
+	<th width="1%">2 курс</th>
+	<th width="1%">3 курс</th>
+	<th width="1%">4 курс</th>
+	<th width="1%">5 курс</th>
+	<th width="1%">6 курс</th>
+	<th width="1%">Прочие группы</th>
+	</tr>
+	<tr>
+	<td valign="top">
+	<a href="/npe/files/_timetable/medcol/6871_6872_6873_6895.xls?rnd=902760" title="20.12.2026 04:58:26">6871_6872_6873_6895</a>
+	<a href="/npe/files/_timetable/medcol/6874_6875.xls?rnd=655087" title="13.12.2026 10:36:26">6874_6875</a>
+	<br>
+	<a href="/npe/files/_timetable/medcol/6881_6882_6883.xls?rnd=32991" title="20.12.2026 04:58:33">6881_6882_6883</a>
+	<a href="/npe/files/_timetable/medcol/6884.xls?rnd=136584" title="13.12.2026 10:36:13">6884</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/medcol/5871_5872_5873_5895.xls?rnd=371949" title="13.12.2026 10:35:53">5871_5872_5873_5895</a>
+	<a href="/npe/files/_timetable/medcol/5874.xls?rnd=417400" title="22.11.2026 10:32:05">5874</a>
+	<br>
+	<a href="/npe/files/_timetable/medcol/5884_5885.xls?rnd=515771" title="22.11.2026 10:32:19">5884_5885</a>
+	<br>
+	<a href="/npe/files/_timetable/medcol/5891_5892.xls?rnd=222697" title="22.11.2026 10:32:28">5891_5892</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/medcol/4871_4872_4873.xls?rnd=199132" title="22.11.2026 10:31:25">4871_4872_4873</a>
+	<a href="/npe/files/_timetable/medcol/4874.xls?rnd=846811" title="22.11.2026 10:31:34">4874</a>
+	<br>
+	<a href="/npe/files/_timetable/medcol/4881_4882_4883.xls?rnd=867062" title="22.11.2026 10:31:44">4881_4882_4883</a>
+	<a href="/npe/files/_timetable/medcol/4884_4885.xls?rnd=583017" title="22.11.2026 10:31:53">4884_4885</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/medcol/3871_3872.xls?rnd=925189" title="22.11.2026 10:31:14">3871_3872</a>
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	</tr>
+</table>
+
+</div>						</div>
+											<div class="col_element">
+					
+<div class="block2" id="npe_instance_125453_npe_content">
+
+	<h2>Политехнический колледж (Старая Русса)<div class="portlet_icons"></div></h2>
+
+	<div style="text-align:center;padding-bottom:3px;font-weight:bold">Расписание занятий на 2-й семестр 2026-2027 учебный год. Возможны изменения!</div>
+<table border="0" class="viewtable">
+	<tr>
+	<th width="1%">1 курс</th>
+	<th width="1%">2 курс</th>
+	<th width="1%">3 курс</th>
+	<th width="1%">4 курс</th>
+	<th width="1%">5 курс</th>
+	<th width="1%">6 курс</th>
+	<th width="1%">Прочие группы</th>
+	</tr>
+	<tr>
+	<td valign="top">
+	<a href="/npe/files/_timetable/ptkrussa/6807.xls?rnd=724273" title="30.12.2026 12:32:45">6807</a>
+	<a href="/npe/files/_timetable/ptkrussa/6808.xls?rnd=238822" title="30.12.2026 12:32:50">6808</a>
+	<br>
+	<a href="/npe/files/_timetable/ptkrussa/6927.xls?rnd=139150" title="30.12.2026 12:32:58">6927</a>
+	<a href="/npe/files/_timetable/ptkrussa/6928.xls?rnd=54957" title="30.12.2026 12:33:04">6928</a>
+	<br>
+	<a href="/npe/files/_timetable/ptkrussa/6977.xls?rnd=956528" title="30.12.2026 12:33:10">6977</a>
+	<br>
+	<a href="/npe/files/_timetable/ptkrussa/6998.xls?rnd=308522" title="30.12.2026 12:33:21">6998</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/ptkrussa/5807.xls?rnd=976947" title="30.12.2026 12:31:48">5807</a>
+	<a href="/npe/files/_timetable/ptkrussa/5808.xls?rnd=450564" title="30.12.2026 12:31:58">5808</a>
+	<br>
+	<a href="/npe/files/_timetable/ptkrussa/5927.xls?rnd=353281" title="30.12.2026 12:32:06">5927</a>
+	<a href="/npe/files/_timetable/ptkrussa/5928.xls?rnd=862535" title="30.12.2026 12:32:21">5928</a>
+	<br>
+	<a href="/npe/files/_timetable/ptkrussa/5977.xls?rnd=64552" title="30.12.2026 12:32:28">5977</a>
+	<br>
+	<a href="/npe/files/_timetable/ptkrussa/5998.xls?rnd=939771" title="30.12.2026 12:32:36">5998</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/ptkrussa/4807.xls?rnd=868650" title="30.12.2026 12:28:42">4807</a>
+	<br>
+	<a href="/npe/files/_timetable/ptkrussa/4927.xls?rnd=857208" title="30.12.2026 12:28:50">4927</a>
+	<a href="/npe/files/_timetable/ptkrussa/4928.xls?rnd=980105" title="30.12.2026 12:28:57">4928</a>
+	<br>
+	<a href="/npe/files/_timetable/ptkrussa/4977.xls?rnd=736229" title="30.12.2026 12:30:19">4977</a>
+	<br>
+	<a href="/npe/files/_timetable/ptkrussa/4998.xls?rnd=6173" title="30.12.2026 12:31:39">4998</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/ptkrussa/3927.xls?rnd=682952" title="30.12.2026 12:28:19">3927</a>
+	<br>
+	<a href="/npe/files/_timetable/ptkrussa/3977.xls?rnd=638988" title="30.12.2026 12:28:25">3977</a>
+	<br>
+	<a href="/npe/files/_timetable/ptkrussa/3998.xls?rnd=661259" title="30.12.2026 12:28:31">3998</a>
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	</tr>
+</table>
+
+</div>						</div>
+											<div class="col_element">
+					
+<div class="block2" id="npe_instance_1924878_npe_content">
+
+	<h2>Отделение СПО ИЮР<div class="portlet_icons"></div></h2>
+
+	<div style="text-align:center;padding-bottom:3px;font-weight:bold">Расписание занятий на 2-й семестр 2025-2026 уч.года. Возможны изменения!!</div>
+<table border="0" class="viewtable">
+	<tr>
+	<th width="1%">1 курс</th>
+	<th width="1%">2 курс</th>
+	<th width="1%">3 курс</th>
+	<th width="1%">4 курс</th>
+	<th width="1%">5 курс</th>
+	<th width="1%">6 курс</th>
+	<th width="1%">Прочие группы</th>
+	</tr>
+	<tr>
+	<td valign="top">
+	<a href="/npe/files/_timetable/spour/6801 6802.xls?rnd=715943" title="28.10.2026 10:27:52">6801</a>
+	<a href="/npe/files/_timetable/spour/6801 6802.xls?rnd=775572" title="28.10.2026 10:27:52">6802</a>
+	<a href="/npe/files/_timetable/spour/6803 6805.xls?rnd=33207" title="12.11.2026 12:14:21">6803</a>
+	<a href="/npe/files/_timetable/spour/6804.xls?rnd=133342" title="12.11.2026 12:14:34">6804</a>
+	<a href="/npe/files/_timetable/spour/6803 6805.xls?rnd=291343" title="12.11.2026 12:14:21">6805</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/spour/5801 5802.xls?rnd=255904" title="02.11.2026 04:02:49">5801</a>
+	<a href="/npe/files/_timetable/spour/5801 5802.xls?rnd=332474" title="02.11.2026 04:02:49">5802</a>
+	<a href="/npe/files/_timetable/spour/5803.xls?rnd=138153" title="19.01.2026 02:45:04">5803</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/spour/4801 4802.xls?rnd=122965" title="19.01.2026 02:45:12">4801</a>
+	<a href="/npe/files/_timetable/spour/4801 4802.xls?rnd=915490" title="19.01.2026 02:45:12">4802</a>
+	<a href="/npe/files/_timetable/spour/4803 4804.xls?rnd=63342" title="19.01.2026 02:45:26">4803</a>
+	<a href="/npe/files/_timetable/spour/4803 4804.xls?rnd=847238" title="19.01.2026 02:45:26">4804</a>
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	</tr>
+</table>
+
+</div>						</div>
+											<div class="col_element">
+					
+<div class="block_content content" id="npe_instance_2043674_npe_content">
+
+	<h1 style="margin-top:16px;">Отделение СПО ПИ<div class="portlet_icons"></div></h1>
+
+	<div style="text-align:center;padding-bottom:3px;font-weight:bold">Расписание занятий на 1-й семестр 2026-2027 уч. года. Возможны изменения!!!</div>
+<table border="0" class="viewtable">
+	<tr>
+	<th width="1%">1 курс</th>
+	<th width="1%">2 курс</th>
+	<th width="1%">3 курс</th>
+	<th width="1%">4 курс</th>
+	<th width="1%">5 курс</th>
+	<th width="1%">6 курс</th>
+	<th width="1%">Прочие группы</th>
+	</tr>
+	<tr>
+	<td valign="top">
+	<a href="/npe/files/_timetable/spoinpo/6861 6971 6972 6973.xls?rnd=154311" title="20.12.2026 10:15:05">6861</a>
+	<br>
+	<a href="/npe/files/_timetable/spoinpo/6861 6971 6972 6973.xls?rnd=202491" title="20.12.2026 10:15:05">6971</a>
+	<a href="/npe/files/_timetable/spoinpo/6861 6971 6972 6973.xls?rnd=902195" title="20.12.2026 10:15:05">6972</a>
+	<a href="/npe/files/_timetable/spoinpo/6861 6971 6972 6973.xls?rnd=110839" title="20.12.2026 10:15:05">6973</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/spoinpo/5861 5862.xls?rnd=511013" title="20.12.2026 10:13:56">5861</a>
+	<a href="/npe/files/_timetable/spoinpo/5861zo.xls?rnd=879141" title="20.12.2026 10:14:22">5861зo</a>
+	<a href="/npe/files/_timetable/spoinpo/5861 5862.xls?rnd=561402" title="20.12.2026 10:13:56">5862</a>
+	<br>
+	<a href="/npe/files/_timetable/spoinpo/5971 5972 5973 5974.xls?rnd=864293" title="20.12.2026 10:14:46">5971</a>
+	<a href="/npe/files/_timetable/spoinpo/5971 5972 5973 5974.xls?rnd=741676" title="20.12.2026 10:14:46">5972</a>
+	<a href="/npe/files/_timetable/spoinpo/5971 5972 5973 5974.xls?rnd=625954" title="20.12.2026 10:14:46">5973</a>
+	<a href="/npe/files/_timetable/spoinpo/5971 5972 5973 5974.xls?rnd=804064" title="20.12.2026 10:14:46">5974</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/spoinpo/4861 4862 4971 4972 4973 4974.xls?rnd=610325" title="20.12.2026 10:13:37">4861</a>
+	<a href="/npe/files/_timetable/spoinpo/4861 4862 4971 4972 4973 4974.xls?rnd=483162" title="20.12.2026 10:13:37">4862</a>
+	<br>
+	<a href="/npe/files/_timetable/spoinpo/4861 4862 4971 4972 4973 4974.xls?rnd=784169" title="20.12.2026 10:13:37">4971</a>
+	<a href="/npe/files/_timetable/spoinpo/4861 4862 4971 4972 4973 4974.xls?rnd=346553" title="20.12.2026 10:13:37">4972</a>
+	<a href="/npe/files/_timetable/spoinpo/4861 4862 4971 4972 4973 4974.xls?rnd=489334" title="20.12.2026 10:13:37">4973</a>
+	<a href="/npe/files/_timetable/spoinpo/4861 4862 4971 4972 4973 4974.xls?rnd=467121" title="20.12.2026 10:13:37">4974</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/spoinpo/3861 3972 3973.xls?rnd=985541" title="20.12.2026 10:12:56">3861</a>
+	<br>
+	<a href="/npe/files/_timetable/spoinpo/3971zo.xls?rnd=150593" title="20.12.2026 10:13:15">3971зo</a>
+	<a href="/npe/files/_timetable/spoinpo/3861 3972 3973.xls?rnd=183063" title="20.12.2026 10:12:56">3972</a>
+	<a href="/npe/files/_timetable/spoinpo/3861 3972 3973.xls?rnd=761113" title="20.12.2026 10:12:56">3973</a>
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	</tr>
+</table>
+
+</div>						</div>
+											<div class="col_element">
+					
+<div class="block_content content" id="npe_instance_2058938_npe_content">
+
+	<h1 style="margin-top:16px;">Отделение СПО ХТИ<div class="portlet_icons"></div></h1>
+
+	<div style="text-align:center;padding-bottom:3px;font-weight:bold">Расписание занятий - Осенний  семестр, 2026-2027 уч. год. Возможны изменения!</div>
+<table border="0" class="viewtable">
+	<tr>
+	<th width="1%">1 курс</th>
+	<th width="1%">2 курс</th>
+	<th width="1%">3 курс</th>
+	<th width="1%">4 курс</th>
+	<th width="1%">5 курс</th>
+	<th width="1%">6 курс</th>
+	<th width="1%">Прочие группы</th>
+	</tr>
+	<tr>
+	<td valign="top">
+	<a href="/npe/files/_timetable/spoibhi/6831.xls?rnd=183799" title="18.12.2026 03:19:03">6831</a>
+	</td>
+	<td valign="top">
+	<a href="/npe/files/_timetable/spoibhi/5831.xls?rnd=316404" title="18.12.2026 03:26:28">5831</a>
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	<td valign="top">
+	&nbsp;
+	</td>
+	</tr>
+</table>
+
+</div>						</div>
+									</div>
+							</div>
+							</div>
+			<!--BEGIN_OF_FOOTER-->
+
+<script>
+
+if ($('.content_menu')[0]) {
+	var index=0;
+	var title='';
+	if ($('.content_menu b')[0]) {
+
+		title=$('.content_menu b').first().html();
+		$('#breadcrumb li>a').removeClass('bc_active');
+		$('#breadcrumb ul').append('<li><a class="bc_active" href="'+location.href+'">'+title+'</a></li>');
+
+		index=0;
+		$('.content_menu b').each(function( index ) {
+			if ($('.block_content h1')[0]) {
+				$('.block_content h1').first().html(title);
+				}
+			});
+
+		}
+
+	index=0;
+
+	$('.row>.row_el .col .col_element').first().prepend('<div class="block2"><h2>Из раздела</h2>'+$('.content_menu').html()+'</div>');
+	$('.content_menu').remove();
+	}
+
+$(document).ready(function() {
+
+	$('.content img').each(function(index) {
+		var width=562;
+
+		if ($(this).parents('.novsu_block_content').length!=0) {
+			width=$(this).parents('.novsu_block_content').first().width();
+			}
+
+		if ($(this).width()>width) {
+			var oldheight=$(this).height();
+			var oldwidth=$(this).width();
+			var k=width/oldwidth;
+
+			$(this).height(parseInt(oldheight*k)).width(width);
+			}
+	});
+});
+
+</script>
+
+
+
+
+	<div style="clear:both;"></div>
+	<div id="footer">
+		<div class="row">
+
+			<div class="novsu_w3 novsu_block_empty">
+
+				<p><strong>© 1994-2027, <a href="https://portal.novsu.ru/dept/29721833/">ЦНИТ НовГУ</a></strong></p>
+				<p><a href="//portal.novsu.ru/">Портал Новгородского государственного университета им. Ярослава Мудрого</a><br />
+				
+				
+
+<p>
+
+
+<!-- Google Analytics -->
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-395459-3");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+<!-- /Google Analytics -->
+
+<!-- CNStats begin -->
+<script type="text/javascript">
+if ("https:"!=document.location.protocol){
+cnsd=document;cnst=escape(cnsd.title);
+cnst=cnst.replace(/\+/g,'%2B');cnsa=navigator.appName;
+cnsn=(cnsa.substring(0,2)=='Mi')?0:1;cnss=screen;cnspx=(cnsn==0)?cnss.colorDepth:cnss.pixelDepth;
+document.write('<img src="http://s1.novsu.ru/cnt-gif1x1.php?e='+cnss.width+'.'+cnss.height+'&amp;d='+cnspx+'&amp;r='+escape(cnsd.referrer)+'&amp;p='+escape(cnsd.location)+'&amp;t='+cnst+'" width="1" height="1" border="0">');
+}
+</script><noscript><img src="http://s1.novsu.ru/cnt-gif1x1.php?468&amp;c=0" width="1" height="1" border="0" alt=""></noscript>
+<!-- CNStats end -->
+
+
+
+</p>
+
+
+
+
+			</div>
+
+			<div class="novsu_w3 novsu_block_empty">
+				<h2>Официальная информация</h2>
+				<ul>
+					<li><a href="//portal.novsu.ru/univer/official/">Сведения об образовательной организации</a></li>
+					<!--<li><a href="//portal.novsu.ru/sveden/">Сведения об образовательной организации</a></li>-->
+					<li><a href="//portal.novsu.ru/univer/struct/">Структура</a></li>
+					<li><a href="//portal.novsu.ru/univer/phonebook/">Телефоны</a></li>
+					<li><a href="//portal.novsu.ru/file/888573">Политика конфиденциальности</a></li>
+				
+					<li><a href="//portal.novsu.ru/faq/">Часто задаваемые вопросы</a></li>
+					<li><a href="//portal.novsu.ru/profit/">Сведения о доходах</a></li>
+					<li><a href="//portal.novsu.ru/anti_corruption/">Противодействие коррупции</a></li>
+										<li><a href="//portal.novsu.ru/antiterror/">Противодействие терроризму и экстремизму</a></li>
+
+				</ul>
+				
+			</div>
+
+			<div class="novsu_w3 novsu_block_empty">
+
+				<h2>Контакты</h2>
+
+				<p><a href="https://yandex.ru/maps/-/CXgG6WJz" target=_blank>173014, Новгородская область, <br />г.о. Великий Новгород, г. Великий Новгород, <br />
+				тер. Антоново, стр. 1  <br /></a>
+				<a href="mailto:novsu@novsu.ru">novsu@novsu.ru</a> <br/>
+				канцелярия: <a href="tel:+78162974558">+7 (8162) 97-45-58</a><br />
+				приёмная комиссия: <a href="tel:+78162332044">+7 (8162) 33-20-44</a> <a href="mailto:pk@novsu.ru">pk@novsu.ru</a> <br />
+				отдел по работе с иностранными студентами: <a href="mailto:fro@novsu.ru">fro@novsu.ru</a> <br />
+				cлужба новостей: <a href="mailto:news@novsu.ru">news@novsu.ru</a><br />
+				
+				
+				
+				
+				</p>
+
+			</div>
+
+			<div class="novsu_w3 novsu_block_empty" id="novsu_social_block" ">
+				<h2>НовГУ в социальных сетях</h2>
+
+						<div class="footer__right-socials-icons">
+                      	
+					  <a href="https://vk.com/novsuru" target="_blank">
+                            <svg width="26" height="26" viewbox="0 0 26 26" fill="none"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                      d="M26 13C26 20.1797 20.1797 26 13 26C5.8203 26 0 20.1797 0 13C0 5.8203 5.8203 0 13 0C20.1797 0 26 5.8203 26 13ZM13.5293 18.7017H12.509C12.509 18.7017 10.2576 18.8373 8.27512 16.7732C6.11301 14.5219 4.2035 10.0545 4.2035 10.0545C4.2035 10.0545 4.09342 9.76154 4.213 9.61995C4.34741 9.46074 4.71355 9.45055 4.71355 9.45055L7.15259 9.43456C7.15259 9.43456 7.38247 9.47303 7.547 9.59376C7.68257 9.69341 7.75858 9.87973 7.75858 9.87973C7.75858 9.87973 8.15277 10.8767 8.67487 11.7786C9.69382 13.5393 10.1684 13.9245 10.5144 13.7358C11.0184 13.4608 10.8673 11.2467 10.8673 11.2467C10.8673 11.2467 10.8766 10.4431 10.6136 10.0853C10.4099 9.80789 10.0257 9.72701 9.85603 9.7043C9.71885 9.68599 9.9441 9.36735 10.2361 9.22437C10.675 9.00932 11.4502 8.99704 12.366 9.00654C13.0795 9.01372 13.2848 9.05822 13.5638 9.12565C14.2112 9.28195 14.191 9.78279 14.1474 10.8634C14.1344 11.1863 14.1193 11.5609 14.1193 11.9936C14.1193 12.091 14.1165 12.1948 14.1136 12.3015C14.0984 12.8549 14.0811 13.4886 14.4454 13.724C14.6321 13.8445 15.0891 13.7421 16.2321 11.8013C16.7739 10.8815 17.1801 9.80001 17.1801 9.80001C17.1801 9.80001 17.2688 9.6072 17.4067 9.52447C17.5479 9.44012 17.7381 9.46607 17.7381 9.46607L20.3048 9.45008C20.3048 9.45008 21.0761 9.35808 21.201 9.70615C21.3319 10.0716 20.9127 10.9249 19.8641 12.3225C18.8682 13.6498 18.3843 14.1376 18.4298 14.5697C18.463 14.8847 18.7775 15.1701 19.3802 15.7295C20.6436 16.9022 20.9804 17.518 21.0604 17.6643C21.0669 17.6762 21.0717 17.6849 21.0751 17.6907C21.6406 18.6283 20.4481 18.7017 20.4481 18.7017L18.1685 18.7335C18.1685 18.7335 17.6786 18.8306 17.0339 18.3877C16.6967 18.1563 16.3671 17.7784 16.053 17.4184C15.573 16.868 15.1292 16.3593 14.7506 16.4794C14.1151 16.681 14.1351 18.0501 14.1351 18.0501C14.1351 18.0501 14.1397 18.3425 13.9949 18.4983C13.8375 18.6679 13.5293 18.7017 13.5293 18.7017Z"
+                                      fill="#002fa7"></path>
+                            </svg>
+                        </a>
+                          <a href="https://t.me/news_novsu" target="_blank">
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M13 26C20.1814 26 26 20.1814 26 13C26 5.81858 20.1814 0 13 0C5.81858 0 0 5.81858 0 13C0 20.1814 5.81858 26 13 26ZM5.94858 12.7183L18.4828 7.88558C19.0645 7.67542 19.5726 8.0275 19.3841 8.90717L19.3852 8.90608L17.251 18.9605C17.0928 19.6733 16.6693 19.8467 16.0767 19.5108L12.8267 17.1156L11.2591 18.6258C11.0858 18.7991 10.9395 18.9453 10.6037 18.9453L10.8344 15.6379L16.8578 10.1963C17.1199 9.96558 16.7993 9.83558 16.4537 10.0653L9.01008 14.7518L5.80125 13.7508C5.10467 13.5298 5.0895 13.0542 5.94858 12.7183V12.7183Z" fill="#002fa7"/>
+                            </svg>
+
+                          </a>
+                          <a href="https://zen.yandex.ru/user/novsuru" target="_blank">
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <g>
+                                <path fill="#002fa7" d="M12.85,0c0,1-.07,2-.11,2.92a24.27,24.27,0,0,1-.49,4.24,6.32,6.32,0,0,1-4.43,4.9A15.54,15.54,0,0,1,4,12.67c-1,.07-2.06.11-3.08.15H0A13,13,0,0,1,12.85,0Z"/>
+                                <path fill="#002fa7" d="M12.84,25.7a2.61,2.61,0,0,1,0,.28l-.13,0A13,13,0,0,1,0,13.82c0-.15,0-.29,0-.43s0-.13,0-.15c.81,0,1.59,0,2.36,0s1.52.08,2.27.14a12,12,0,0,1,3.92.84,6.3,6.3,0,0,1,3.68,4.61,24.06,24.06,0,0,1,.49,4.24C12.78,24,12.81,24.83,12.84,25.7Z"/>
+                                <path fill="#002fa7" d="M13.35,4.13c-.09-1.37-.12-2.75-.18-4.13A13,13,0,0,1,26,12.84l-3.71-.16a19.52,19.52,0,0,1-3.42-.44,6.28,6.28,0,0,1-4.76-4A13.58,13.58,0,0,1,13.35,4.13Z"/>
+                                <path fill="#002fa7" d="M21.91,13.35c1.36-.09,2.72-.13,4.09-.18A13,13,0,0,1,13.32,26h-.14v-.3c0-.88.07-1.76.11-2.65a22,22,0,0,1,.49-4.2A6.28,6.28,0,0,1,18,14,14.36,14.36,0,0,1,21.91,13.35Z"/>
+                              </g>
+                            </svg>
+                          </a>
+
+                            <a href="https://rutube.ru/channel/24251522/" target="_blank">
+                                <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <g>
+                                    <path fill="#002fa7" d="M14.63,11.42a1.12,1.12,0,0,1-1.19,1.17H10.65v-1h0V10c1,0,2,0,2.94,0A1.17,1.17,0,0,1,14.63,11.42Z"/>
+                                    <path fill="#002fa7" d="M13,0A13,13,0,1,0,26,13,13,13,0,0,0,13,0Zm5.64,19.67H14.57l-2.43-3.35H10.65v3.35H7V6.29c.13,0,4.35,0,6.34,0A5.06,5.06,0,0,1,17,7.7a4.73,4.73,0,0,1,1.37,3.54,4.84,4.84,0,0,1-2.15,4.28.64.64,0,0,0-.13.12l2.92,4Z"/>
+                                  </g>
+                                </svg>
+                            </a>
+                          <a href="https://ok.ru/group/58723346087948" target="_blank">
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <g>
+                                <path fill="#002fa7" d="M11,8.52a1.94,1.94,0,1,1,1.93,2A1.94,1.94,0,0,1,11,8.52Z"/>
+                                <path fill="#002fa7" d="M13,0A13,13,0,1,0,26,13,13,13,0,0,0,13,0Zm0,3.77A4.76,4.76,0,1,1,8.23,8.53,4.75,4.75,0,0,1,13,3.77Zm1.83,13.4,2.69,2.67a1.3,1.3,0,0,1-.69,2.24,1.29,1.29,0,0,1-1.15-.38L13,19.07l0,0c-.12.11-.24.2-.34.3l-2.19,2.33a1.23,1.23,0,0,1-1.3.37,1.3,1.3,0,0,1-.61-2.15c.85-.9,1.71-1.79,2.57-2.68l.13-.14-.65-.17a7.9,7.9,0,0,1-2.49-1.17,1.3,1.3,0,0,1-.47-1.35,1.28,1.28,0,0,1,1.06-1,1.26,1.26,0,0,1,1,.22,5.42,5.42,0,0,0,2.32.9,5.84,5.84,0,0,0,1,.08A5.73,5.73,0,0,0,16,13.75a2.1,2.1,0,0,1,.61-.32,1.31,1.31,0,0,1,1.48.71,1.29,1.29,0,0,1-.37,1.59,7.13,7.13,0,0,1-2.19,1.09c-.24.08-.5.14-.75.2l-.09,0,0,.05A.4.4,0,0,1,14.81,17.17Z"/>
+                                <path fill="#002fa7" d="M14.92,8.53A1.94,1.94,0,1,1,13,6.59,1.92,1.92,0,0,1,14.92,8.53Z"/>
+                              </g>
+                            </svg>
+                          </a>
+						  <a href="https://max.ru/novsuru">
+                          <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g transform="scale(0.0565) translate(-100, -38.7)">
+                              <path d="M400.883 272.841C400.423 283.981 396.813 294.331 390.943 303.911C387.663 309.261 383.923 314.171 379.353 318.421C364.133 332.611 346.143 339.451 325.313 337.891C314.293 337.071 304.143 333.191 294.903 327.111C293.633 326.271 292.953 326.361 291.893 327.401C288.003 331.201 283.863 334.711 279.133 337.441C274.453 340.131 272.363 339.581 269.743 334.881C266.193 328.521 264.563 321.511 263.113 314.461C261.043 304.381 260.213 294.171 260.133 284.961C260.143 269.511 261.843 255.421 267.463 242.051C275.253 223.501 287.913 209.731 307.063 202.571C317.393 198.711 328.083 197.661 338.993 199.081C351.603 200.731 363.163 205.181 373.163 213.091C392.413 228.321 401.903 248.281 400.883 272.841Z" fill="white"/>
+                              <path d="M330.008 38.7031C202.988 38.7031 100.008 141.673 100.008 268.703C100.008 395.723 202.988 498.703 330.008 498.703C457.038 498.703 560.008 395.723 560.008 268.703C560.008 141.673 457.038 38.7031 330.008 38.7031ZM468.778 274.803C467.888 295.823 462.668 315.653 452.578 334.193C446.358 345.613 438.828 356.013 429.708 365.273C419.938 375.193 408.908 383.433 396.628 390.013C382.858 397.403 368.268 402.353 352.818 404.513C335.878 406.873 318.948 407.093 302.248 402.643C292.018 399.923 283.118 394.493 274.548 388.493C271.458 386.323 271.518 386.383 268.888 388.993C261.928 395.883 253.568 400.493 244.398 403.723C237.898 406.013 231.228 407.383 224.308 406.583C219.788 406.063 215.718 404.583 213.108 400.403C211.268 397.453 211.488 394.213 211.368 391.003C210.978 380.723 209.538 370.593 207.108 360.593C207.068 360.433 206.918 360.293 206.828 360.153C202.648 342.213 197.118 324.593 194.348 306.313C191.908 290.163 190.918 273.973 191.868 257.653C192.398 248.563 194.018 239.623 196.468 230.913C198.878 222.363 202.028 214.003 206.208 206.113C220.058 179.983 240.078 160.063 266.358 146.443C283.928 137.333 302.648 132.323 322.328 130.913C332.778 130.173 343.218 130.543 353.598 132.183C366.168 134.173 378.258 137.723 389.778 143.133C410.788 153.003 428.198 167.273 441.948 186.003C454.268 202.783 462.288 221.413 466.358 241.783C468.318 252.703 469.248 263.713 468.778 274.803Z" fill="#002fa7"/>
+                              </g>      
+                        </svg>
+                        </a>
+                    </div>
+			</div>
+			
+		</div>
+
+	<div style="clear:both;"></div>
+	</div>
+
+<script>
+
+
+function rorder_divs() {
+	var items = new Array();
+	if ($('.npe_centercolumn').length) {
+		items[0]=$('.npe_leftcolumn');
+		items[1]=$('.npe_centercolumn');
+		items[2]=$('.npe_rightcolumn');
+		var $parent=$('.npe_centercolumn').parent();
+
+		$('.npe_rightcolumn').remove();
+		$('.npe_centercolumn').remove();
+		$('.npe_leftcolumn').remove();
+
+		if (document.width<1145) {
+			$parent.append(items[1]);
+			$parent.append(items[0]);
+			$parent.append(items[2]);
+			}
+		else {
+			$parent.append(items[0]);
+			$parent.append(items[1]);
+			$parent.append(items[2]);
+			}
+		}
+
+	if ($('.npe_centerbigcolumn').length) {
+		items[0]=$('.npe_leftbigcolumn');
+		items[1]=$('.npe_centerbigcolumn');
+		var $parent=$('.npe_centerbigcolumn').parent();
+
+		$('.npe_centerbigcolumn').remove();
+		$('.npe_leftbigcolumn').remove();
+
+		if (document.width<1145) {
+			$parent.append(items[1]);
+			$parent.append(items[0]);
+			}
+		else {
+			$parent.append(items[0]);
+			$parent.append(items[1]);
+			}
+		}
+
+	}
+
+$(window).resize(function() {rorder_divs();});
+rorder_divs();
+
+
+{
+var i=0;
+
+function fancy_next($that) {
+	var j=0;
+	var visible=0;
+	$that.parent().parent().find('img').each(function() {
+		if ($(this).css('display')!='none') visible=j;
+		j++;
+		});
+	j--;
+
+	visible++;
+
+	if (visible<=j) {
+
+		var i=0;
+		$that.parent().parent().find('img').each(function() {
+			if (i==visible) $(this).show(); else $(this).hide();
+			i++;
+			});
+
+		$that.parent().parent().find('.fancy_nav').remove();
+
+		if (visible>=j)
+			$('.fancy_album').prepend('<div class="fancy_nav" style="margin-bottom:6px;text-align:center;color:#666"><a href="#" class="fancy_prev_image" onclick="return fancy_prev($(this));">Назад</a> | '+(visible+1)+' из '+(j+1)+' | Вперед</div>');
+		else
+			$('.fancy_album').prepend('<div class="fancy_nav" style="margin-bottom:6px;text-align:center;color:#666"><a href="#" class="fancy_prev_image" onclick="return fancy_prev($(this));">Назад</a> | '+(visible+1)+' из '+(j+1)+' | <a href="#" class="fancy_next_image" onclick="return fancy_next($(this));">Вперед</a></div>');
+
+		}
+
+	return false;
+	}
+
+function fancy_prev($that) {
+	var j=0;
+	var visible=0;
+	$that.parent().parent().find('img').each(function() {
+		if ($(this).css('display')!='none') visible=j;
+		j++;
+		});
+	j--;
+
+	visible--
+
+	if (visible>=0) {
+
+		var i=0;
+		$that.parent().parent().find('img').each(function() {
+			if (i==visible) $(this).show(); else $(this).hide();
+			i++;
+			});
+
+		$that.parent().parent().find('.fancy_nav').remove();
+
+		if (visible<=0)
+			$('.fancy_album').prepend('<div class="fancy_nav" style="margin-bottom:6px;text-align:center;color:#666">Назад | '+(visible+1)+' из '+(j+1)+' | <a href="#" class="fancy_next_image" onclick="return fancy_next($(this));">Вперед</a></div>');
+		else
+			$('.fancy_album').prepend('<div class="fancy_nav" style="margin-bottom:6px;text-align:center;color:#666"><a href="#" class="fancy_prev_image" onclick="return fancy_prev($(this));">Назад</a> | '+(visible+1)+' из '+(j+1)+' | <a href="#" class="fancy_next_image" onclick="return fancy_next($(this));">Вперед</a></div>');
+
+		}
+
+	return false;
+	}
+
+$('.fancy_album img').each(function() {
+	if (i>0) $(this).hide();
+	i++;
+	});
+
+$('.fancy_album').prepend('<div class="fancy_nav" style="margin-bottom:6px;text-align:center;color:#666">Назад | 1 из '+i+' | <a href="#" class="fancy_next_image" onclick="return fancy_next($(this));">Вперед</a></div>');
+
+}
+
+</script>
+<!-- Top.Mail.Ru counter -->
+<script type="text/javascript">
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "3607675", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+  if (d.getElementById(id)) return;
+  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+  ts.src = "https://top-fwz1.mail.ru/js/code.js";
+  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+  if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+})(document, window, "tmr-code");
+</script>
+<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3607675;js=na" style="position:absolute;left:-9999px;" alt="Top.Mail.Ru" /></div></noscript>
+<!-- /Top.Mail.Ru counter -->
+
+</div>
+
+
+ 
+
+</body> 
+</html>
